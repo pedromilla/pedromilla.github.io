@@ -14,6 +14,9 @@
   --secondary: #{$t-secondary};
   --tag-bg: #{$t-tag-bg};
   --tag-text: #{$t-tag-text};
+  --emphasis: #{$t-emphasis};
+  --on-emphasis: #{$t-on-emphasis};
+  --emphasis-accent: #{$t-emphasis-accent};
 }
 
 // Typography: H1 700, H2/H3 600, body 18px / 1.6, lines <= 70 characters.
@@ -41,10 +44,29 @@ main li {
   letter-spacing: 0.04em;
 }
 
-// Focus always visible (3 px).
+// Focus always visible (3 px); on emphasis blocks the ring uses emphasis-accent.
 :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
+}
+.navbar :focus-visible,
+.kpi-box :focus-visible {
+  outline-color: var(--emphasis-accent);
+}
+
+// Emphasis block for key content (results, KPIs).
+.kpi-box {
+  background: var(--emphasis);
+  color: var(--on-emphasis);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+.kpi-box .kpi {
+  color: var(--emphasis-accent);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 // Skip link (Quarto renders it as .visually-hidden-focusable): styled when focused.
@@ -97,7 +119,8 @@ main a:hover {
 .project-card {
   background: var(--surface);
   border: 1px solid var(--surface-alt);
-  border-radius: 0.5rem;
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 0.5rem 0.5rem;
   padding: 1rem 1.25rem;
 }
 .project-card h3 {
