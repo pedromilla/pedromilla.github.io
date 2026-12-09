@@ -56,6 +56,29 @@ flowchart LR
 4. **Probar fuera de muestra:** fijar las políticas con datos hasta un corte y aplicar ambas
    estrategias a la demanda real que vino después.
 
+## La app en cuatro gráficos
+
+La app ([demo en vivo]([DEMO_URL_P03])) recorre el mismo flujo con la muestra de Car Parts o con
+un CSV propio. Las imágenes salen de `make figures` en el repo, con el mismo código de la app.
+
+![**Clasificación.** Cada punto es una pieza según el intervalo medio entre demandas (ADI) y la
+variabilidad del tamaño de la demanda (CV²); las líneas punteadas son los cortes de
+Syntetos-Boylan. Al seleccionar con lazo o caja, la app filtra el pronóstico y la
+descarga.](img/partsplanner/v1_clasificacion.png){fig-alt="Dispersión en escala logarítmica de ADI contra CV². Casi todas las piezas quedan a la derecha del corte de ADI: la mayoría son intermitentes, en verde azulado, y una parte son irregulares, en cobre, por encima del corte de CV². Casi ninguna es suave o errática."}
+
+![**Pronóstico.** Demanda de los últimos 24 meses de la pieza de mayor consumo anual, pronóstico a
+3 meses con bandas de 50, 80 y 95 % y la línea del nivel de stock optimizado para esa
+pieza.](img/partsplanner/v2_pronostico.png){fig-alt="Barras grises con unas pocas demandas aisladas en 24 meses; a la derecha, un pronóstico plano con bandas sombreadas que se ensanchan hacia arriba; una línea horizontal cobre marca el nivel de pedido optimizado."}
+
+![**Política.** Frontera en demanda real fuera de muestra: cada punto es un fill rate objetivo. La
+curva optimizada (cobre) queda a la derecha y más abajo que la del baseline normal (gris); el
+baseline no alcanza ese nivel de servicio aunque suba su objetivo. Los rombos son los objetivos por
+criticidad.](img/partsplanner/v3_frontera.png){fig-alt="Dos curvas de costo anual contra fill rate. La curva gris del baseline baja desde fill rates bajos y costo alto, pero se detiene antes de los fill rates de la otra; la curva cobre de la política optimizada empieza donde termina la gris, con menor costo, y sube suavemente hacia fill rates más altos."}
+
+![**Trayectoria.** Una simulación de 24 meses para la misma pieza y la misma demanda: la política
+optimizada mantiene más stock y pierde menos ventas (cruces) que el
+baseline.](img/partsplanner/v4_stock.png){fig-alt="Dos líneas escalonadas de stock en bodega durante 24 meses. La línea cobre de la política optimizada se mantiene alta y casi no toca cero; la línea gris del baseline se mantiene baja y llega a cero varias veces, con cruces que marcan ventas perdidas."}
+
 ## Resultados
 
 <!-- results:tables:start -->
