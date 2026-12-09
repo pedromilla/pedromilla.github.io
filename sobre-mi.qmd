@@ -1,0 +1,18 @@
+---
+title: "Sobre mí"
+description: "Quién soy y por qué combino ingeniería mecánica con ciencia de datos."
+---
+
+[FOTO_O_AVATAR]
+
+Soy [NOMBRE_APELLIDO], Analista Data Scientist con formación de Ingeniero Mecánico Automotriz
+([UNIVERSIDAD_PREGRADO]) y máster en Data Science ([UNIVERSIDAD_MASTER]).
+
+## Qué hago
+
+Uso ciencia de datos para que vehículos y máquinas paren menos: pronosticar repuestos, detectar
+defectos en campo, anticipar fallas de componentes y medir la eficiencia energética de una flota.
+
+## En qué estoy ahora
+
+[PROYECTO_ACTUAL]

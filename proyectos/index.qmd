@@ -1,0 +1,44 @@
+---
+title: "Proyectos"
+description: "Cuatro proyectos aplicados a automotriz, maquinaria y repuestos."
+---
+
+Cada proyecto sigue la misma lógica: dolor expresado en costo → modelo comparado contra un
+baseline → decisión recomendada → demo pública.
+
+::: {.project-grid}
+
+::: {.project-card}
+[Abastecer]{.tag}
+
+### [PartsPlanner](partsplanner.qmd)
+
+Demanda intermitente e inventario de repuestos. **Usuario:** planificador de repuestos o gerente
+de postventa.
+:::
+
+::: {.project-card}
+[Servir]{.tag}
+
+### [FieldSignal](fieldsignal.qmd)
+
+Señal temprana de defectos en campo. **Usuario:** ingeniero de calidad en campo o de garantías.
+:::
+
+::: {.project-card}
+[Mantener]{.tag}
+
+### [FleetHealth](fleethealth.qmd)
+
+Riesgo de falla de componente en camiones. **Usuario:** jefe de mantenimiento de flota.
+:::
+
+::: {.project-card}
+[Operar]{.tag}
+
+### [EnergyLens](energylens.qmd)
+
+Eficiencia energética de flota mixta. **Usuario:** gerente de flota.
+:::
+
+:::

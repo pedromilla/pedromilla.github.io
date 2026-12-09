@@ -1,0 +1,42 @@
+/*-- scss:defaults --*/
+// Palette A "Óxido y Grafito": single source of color tokens.
+// Contrast is checked by tools/check_contrast.py (text >= 4.5:1, non-text >= 3:1).
+// Naming: $<mode>-<token>; the checker parses these lines, keep one token per line.
+
+// Light
+$light-bg: #F3EFE7;
+$light-surface: #FFFFFF;
+$light-surface-alt: #E6E0D4;
+$light-text: #1E2326;
+$light-text-muted: #545B5E;
+$light-accent: #B0432A;
+$light-accent-hover: #933823;
+$light-on-accent: #FFFFFF;
+$light-secondary: #2F5D57;
+$light-tag-bg: #DCE7E2;
+$light-tag-text: #24504A;
+$light-chart-1: #B0432A;
+$light-chart-2: #2F5D57;
+$light-chart-3: #8A6A12;
+$light-chart-4: #4F6378;
+$light-chart-5: #7A7F82;
+
+// Dark (the spec defines no dark accent-hover: hover keeps the accent and adds underline)
+$dark-bg: #16181A;
+$dark-surface: #202326;
+$dark-surface-alt: #2A2E31;
+$dark-text: #EEEAE2;
+$dark-text-muted: #B3AEA5;
+$dark-accent: #E07A57;
+$dark-accent-hover: #E07A57;
+$dark-on-accent: #16181A;
+$dark-secondary: #7FB5AC;
+$dark-tag-bg: #1F3431;
+$dark-tag-text: #A6D3CB;
+$dark-chart-1: #E07A57;
+$dark-chart-2: #7FB5AC;
+$dark-chart-3: #D4AE4F;
+$dark-chart-4: #8FA3BA;
+$dark-chart-5: #9A9FA2;
+
+$font-stack: "Fira Sans Extra Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;

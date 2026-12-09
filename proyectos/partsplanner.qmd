@@ -1,0 +1,32 @@
+---
+title: "PartsPlanner"
+subtitle: "Demanda intermitente e inventario de repuestos"
+description: "Pronóstico de demanda intermitente y política de inventario para repuestos."
+---
+
+[Abastecer]{.tag}
+
+## Problema
+
+Gran parte del catálogo de repuestos vende poco y de forma esporádica. Los métodos clásicos
+fallan con tantos ceros: hay quiebres en piezas críticas y capital inmovilizado en piezas lentas.
+
+## Usuario y decisión
+
+Planificador de repuestos o gerente de postventa: qué método de pronóstico y qué política de
+inventario usar por clase de SKU para cumplir el nivel de servicio al menor costo.
+
+## Datos
+
+Car Parts Dataset (Zenodo, DOI 10.5281/zenodo.4656021, CC BY 4.0) más atributos y demanda
+sintéticos calibrados con las distribuciones medidas en los datos reales.
+
+## Resultados
+
+[RESULTADO_CLAVE_P03]
+
+## Demo y código {.link-list}
+
+- Demo en vivo: [DEMO_URL_P03]
+- Respaldo estático: <https://[GITHUB_USER].github.io/spare-parts-demand-inventory/>
+- Código: <https://github.com/[GITHUB_USER]/spare-parts-demand-inventory>

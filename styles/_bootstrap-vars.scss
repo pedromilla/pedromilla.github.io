@@ -1,0 +1,23 @@
+// Map the active mode's tokens ($t-*) to Bootstrap / Quarto variables.
+$body-bg: $t-bg;
+$body-color: $t-text;
+$body-secondary-color: $t-text-muted;
+$primary: $t-accent;
+$secondary: $t-secondary;
+$link-color: $t-accent;
+$link-hover-color: $t-accent-hover;
+$navbar-bg: $t-surface;
+$navbar-fg: $t-text;
+$navbar-hl: $t-accent;
+$footer-bg: $t-surface-alt;
+$footer-fg: $t-text;
+$text-muted: $t-text-muted;
+$border-color: $t-surface-alt;
+$code-color: $t-secondary;
+
+$font-family-sans-serif: $font-stack;
+$headings-font-family: $font-stack;
+$font-size-root: 18px;
+$font-size-base: 1rem; // Quarto defaults to 1.25rem; body text stays at 18 px.
+$line-height-base: 1.6;
+$headings-font-weight: 600;

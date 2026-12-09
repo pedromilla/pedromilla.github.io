@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/fonts/
+
+lang: es
+
+website:
+  title: "[NOMBRE_APELLIDO]"
+  description: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
+  site-url: "https://[GITHUB_USER].github.io"
+  navbar:
+    title: "[NOMBRE_APELLIDO]"
+    left:
+      - href: proyectos/index.qmd
+        text: Proyectos
+      - href: demos.qmd
+        text: Demos
+      - href: cv/index.qmd
+        text: CV
+      - href: herramientas.qmd
+        text: Herramientas
+      - href: sobre-mi.qmd
+        text: Sobre mí
+      - href: contacto.qmd
+        text: Contacto
+  page-footer:
+    left: "© 2026 [NOMBRE_APELLIDO] · Código bajo licencia MIT"
+    right: "Hecho con [Quarto](https://quarto.org)"
+
+format:
+  html:
+    # Quarto stacks scss:defaults in reverse order: _tokens.scss goes last so it is declared first.
+    theme:
+      light: [default, styles/light.scss, styles/_tokens.scss]
+      dark: [default, styles/dark.scss, styles/_tokens.scss]
+    css: styles/fonts.css
+    respect-user-color-scheme: true
+    smooth-scroll: false
+    toc: false
+
+execute:
+  freeze: auto

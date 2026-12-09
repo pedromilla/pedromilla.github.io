@@ -1,0 +1,23 @@
+---
+title: "Herramientas"
+description: "Herramientas usadas en los proyectos del portafolio."
+---
+
+Solo se listan herramientas usadas en código de este portafolio. La lista crece con cada
+proyecto.
+
+## Datos y modelado
+
+- Python, NumPy, pandas
+- pandera (contratos de datos)
+
+## Visualización y apps
+
+- Plotly
+- Streamlit
+- Quarto
+
+## Calidad e integración continua
+
+- pytest, ruff
+- GitHub Actions

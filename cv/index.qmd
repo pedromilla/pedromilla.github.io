@@ -1,0 +1,20 @@
+---
+title: "CV"
+description: "Currículum de [NOMBRE_APELLIDO]."
+---
+
+[Descargar CV en PDF]([URL_CV_PDF])
+
+## Perfil
+
+Analista Data Scientist con formación de Ingeniero Mecánico Automotriz. [AÑOS_EXPERIENCIA] años
+de experiencia. [CIUDAD_PAIS].
+
+## Formación
+
+- Máster en Data Science — [UNIVERSIDAD_MASTER]
+- Ingeniería Mecánica Automotriz — [UNIVERSIDAD_PREGRADO]
+
+## Experiencia
+
+[EXPERIENCIA]

@@ -1,0 +1,133 @@
+// Shared rules for both modes. Uses the active mode's $t-* tokens.
+// @font-face lives in styles/fonts.css (plain CSS, paths relative to that file).
+
+:root {
+  --font-sans: #{$font-stack};
+  --bg: #{$t-bg};
+  --surface: #{$t-surface};
+  --surface-alt: #{$t-surface-alt};
+  --text: #{$t-text};
+  --text-muted: #{$t-text-muted};
+  --accent: #{$t-accent};
+  --accent-hover: #{$t-accent-hover};
+  --on-accent: #{$t-on-accent};
+  --secondary: #{$t-secondary};
+  --tag-bg: #{$t-tag-bg};
+  --tag-text: #{$t-tag-text};
+}
+
+// Typography: H1 700, H2/H3 600, body 18px / 1.6, lines <= 70 characters.
+h1,
+.quarto-title .title {
+  font-weight: 700;
+}
+h2,
+h3 {
+  font-weight: 600;
+}
+main p,
+main li {
+  max-width: 70ch;
+}
+.kpi {
+  font-variant-numeric: tabular-nums;
+}
+
+// Navigation and tags: 500, uppercase.
+.navbar .nav-link,
+.tag {
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+// Focus always visible (3 px).
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+// Skip link (Quarto renders it as .visually-hidden-focusable): styled when focused.
+a.visually-hidden-focusable[href$="#quarto-document-content"]:focus {
+  position: fixed;
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 2000;
+  padding: 0.75rem 1rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+// Touch targets: buttons and nav items >= 44 px; standalone link lists >= 24 px
+// (links inside sentences are exempt under WCAG 2.5.8 and must keep wrapping).
+.navbar .nav-link,
+.btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.navbar-toggler,
+.quarto-color-scheme-toggle,
+.aa-DetachedSearchButton {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.link-list li {
+  min-height: 24px;
+  padding: 0.15rem 0;
+}
+main a {
+  text-underline-offset: 0.15em;
+}
+main a:hover {
+  text-decoration-thickness: 2px;
+}
+
+// Project cards.
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-alt);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+.project-card h3 {
+  margin-top: 0.25rem;
+}
+.tag {
+  display: inline-block;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+// Wide content scrolls inside its own region instead of the page.
+.table-scroll {
+  overflow-x: auto;
+}
+main pre,
+main img {
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

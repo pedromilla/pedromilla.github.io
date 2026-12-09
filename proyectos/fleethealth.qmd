@@ -1,0 +1,32 @@
+---
+title: "FleetHealth"
+subtitle: "Riesgo de falla de componente en camiones"
+description: "Supervivencia y riesgo de falla de componentes con datos operacionales de camiones."
+---
+
+[Mantener]{.tag}
+
+## Problema
+
+Una falla en ruta detiene el camión, y el mantenimiento por calendario cambia piezas sanas o
+llega tarde.
+
+## Usuario y decisión
+
+Jefe de mantenimiento de flota: a qué camiones inspeccionar esta semana para minimizar el costo
+esperado.
+
+## Datos
+
+SCANIA Component X (researchdata.se, CC BY 4.0): lecturas operacionales, especificaciones y
+tiempos a la falla. Las variables están anonimizadas.
+
+## Resultados
+
+[RESULTADO_CLAVE_P02]
+
+## Demo y código {.link-list}
+
+- Demo en vivo: [DEMO_URL_P02]
+- Respaldo estático: <https://[GITHUB_USER].github.io/truck-component-failure-risk/>
+- Código: <https://github.com/[GITHUB_USER]/truck-component-failure-risk>

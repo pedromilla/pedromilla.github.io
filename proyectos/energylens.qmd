@@ -1,0 +1,31 @@
+---
+title: "EnergyLens"
+subtitle: "Eficiencia energética de flota mixta"
+description: "Consumo normalizado por ruta, clima y tráfico, e idoneidad para electrificar."
+---
+
+[Operar]{.tag}
+
+## Problema
+
+Sin normalizar por ruta, clima y tráfico no se distingue a un conductor ineficiente de una ruta
+difícil, ni se sabe qué vehículos conviene electrificar.
+
+## Usuario y decisión
+
+Gerente de flota: a quién capacitar y qué vehículos son aptos para reemplazo eléctrico.
+
+## Datos
+
+Vehicle Energy Dataset (VED, Apache 2.0): 383 autos particulares en Ann Arbor, nov‑2017 a
+nov‑2018. Nunca se muestran trazas GPS individuales; solo agregados por zona.
+
+## Resultados
+
+[RESULTADO_CLAVE_P08]
+
+## Demo y código {.link-list}
+
+- Demo en vivo: [DEMO_URL_P08]
+- Respaldo estático: <https://[GITHUB_USER].github.io/fleet-energy-efficiency/>
+- Código: <https://github.com/[GITHUB_USER]/fleet-energy-efficiency>

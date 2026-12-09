@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+
+$t-bg: $dark-bg;
+$t-surface: $dark-surface;
+$t-surface-alt: $dark-surface-alt;
+$t-text: $dark-text;
+$t-text-muted: $dark-text-muted;
+$t-accent: $dark-accent;
+$t-accent-hover: $dark-accent-hover;
+$t-on-accent: $dark-on-accent;
+$t-secondary: $dark-secondary;
+$t-tag-bg: $dark-tag-bg;
+$t-tag-text: $dark-tag-text;
+
+@import "bootstrap-vars";
+
+/*-- scss:rules --*/
+@import "base";

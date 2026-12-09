@@ -1,0 +1,14 @@
+---
+title: "Contacto"
+description: "Cómo contactar a [NOMBRE_APELLIDO]."
+---
+
+Sin formularios: escríbeme directamente.
+
+::: {.link-list}
+- Email: <[EMAIL_CONTACTO]>
+- LinkedIn: [[LINKEDIN_URL]]([LINKEDIN_URL])
+- GitHub: <https://github.com/[GITHUB_USER]>
+:::
+
+Ubicación: [CIUDAD_PAIS].

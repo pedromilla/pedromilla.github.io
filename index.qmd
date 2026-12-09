@@ -1,0 +1,62 @@
+---
+title: "[NOMBRE_APELLIDO]"
+subtitle: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
+description: "Portafolio de ciencia de datos aplicada a automotriz, maquinaria y repuestos."
+---
+
+Analista Data Scientist con formación de Ingeniero Mecánico Automotriz y máster en Data Science
+([UNIVERSIDAD_MASTER]). Busco [TIPO_DE_ROL] en [CIUDAD_PAIS].
+
+## Cuatro proyectos, un ciclo de vida del activo
+
+Operar → mantener → abastecer → servir, y la señal de campo vuelve a ingeniería y calidad. Cada
+proyecto parte de un dolor expresado en costo, compara un modelo contra un baseline honesto y
+termina en una decisión recomendada con demo pública.
+
+::: {.project-grid}
+
+::: {.project-card}
+[Abastecer]{.tag}
+
+### [PartsPlanner](proyectos/partsplanner.qmd)
+
+Demanda intermitente e inventario de repuestos.
+
+**Resultado:** [RESULTADO_CLAVE_P03]
+:::
+
+::: {.project-card}
+[Servir]{.tag}
+
+### [FieldSignal](proyectos/fieldsignal.qmd)
+
+Señal temprana de defectos en campo a partir de quejas públicas.
+
+**Resultado:** [RESULTADO_CLAVE_P01]
+:::
+
+::: {.project-card}
+[Mantener]{.tag}
+
+### [FleetHealth](proyectos/fleethealth.qmd)
+
+Riesgo de falla de componente en camiones.
+
+**Resultado:** [RESULTADO_CLAVE_P02]
+:::
+
+::: {.project-card}
+[Operar]{.tag}
+
+### [EnergyLens](proyectos/energylens.qmd)
+
+Eficiencia energética de una flota mixta.
+
+**Resultado:** [RESULTADO_CLAVE_P08]
+:::
+
+:::
+
+## Contacto
+
+¿Conversamos? Encuentra mis datos en la página de [contacto](contacto.qmd).

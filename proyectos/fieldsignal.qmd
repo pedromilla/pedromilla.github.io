@@ -1,0 +1,38 @@
+---
+title: "FieldSignal"
+subtitle: "Señal temprana de defectos en campo"
+description: "Alertas tempranas de defectos a partir de quejas y recalls públicos de NHTSA."
+---
+
+[Servir]{.tag}
+
+::: {.callout-important}
+## Aviso
+
+Análisis histórico de demostración con datos públicos. No afirma la existencia de defectos en
+ninguna marca ni modelo.
+:::
+
+## Problema
+
+Un defecto sistémico se confirma meses después de las primeras quejas.
+
+## Usuario y decisión
+
+Ingeniero de calidad en campo o de garantías: qué combinaciones marca‑modelo‑año‑componente
+revisar primero, dada la capacidad semanal del equipo.
+
+## Datos
+
+Quejas y recalls de NHTSA ODI (datos públicos del gobierno de EE.UU.). Solo se muestran extractos
+breves de las narrativas, filtrados para eliminar datos personales.
+
+## Resultados
+
+[RESULTADO_CLAVE_P01]
+
+## Demo y código {.link-list}
+
+- Demo en vivo: [DEMO_URL_P01]
+- Respaldo estático: <https://[GITHUB_USER].github.io/field-defect-early-warning/>
+- Código: <https://github.com/[GITHUB_USER]/field-defect-early-warning>

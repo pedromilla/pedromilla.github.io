@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+
+$t-bg: $light-bg;
+$t-surface: $light-surface;
+$t-surface-alt: $light-surface-alt;
+$t-text: $light-text;
+$t-text-muted: $light-text-muted;
+$t-accent: $light-accent;
+$t-accent-hover: $light-accent-hover;
+$t-on-accent: $light-on-accent;
+$t-secondary: $light-secondary;
+$t-tag-bg: $light-tag-bg;
+$t-tag-text: $light-tag-text;
+
+@import "bootstrap-vars";
+
+/*-- scss:rules --*/
+@import "base";
