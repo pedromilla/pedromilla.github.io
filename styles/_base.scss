@@ -139,6 +139,13 @@ main a:hover {
 .table-scroll {
   overflow-x: auto;
 }
+// Markdown tables (e.g. generated results) scroll sideways on narrow screens.
+@media (max-width: 575.98px) {
+  main table {
+    display: block;
+    overflow-x: auto;
+  }
+}
 main pre,
 main img {
   max-width: 100%;
