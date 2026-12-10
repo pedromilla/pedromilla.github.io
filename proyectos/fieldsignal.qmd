@@ -90,9 +90,10 @@ de quejas esperadas y su banda del 95 %, los meses en alerta (triángulos) y el 
 (línea punteada). La señal apareció muchos meses antes del
 recall.](img/fieldsignal/f1_serie.png){fig-alt="Barras grises de quejas mensuales que suben por encima de una banda sombreada de quejas esperadas en 2023; triángulos cobre marcan meses en alerta; una línea vertical punteada marca el recall a fines de 2024."}
 
-![**Modos de falla.** Cada punto es una queja de la muestra; las que describen fallas parecidas
-quedan cerca. Los colores son modos de falla encontrados en el texto, nombrados por sus palabras
-más típicas (en inglés).](img/fieldsignal/f2_mapa.png){fig-alt="Nube de puntos grises con grupos de colores bien separados, cada uno un modo de falla como dirección asistida, transmisión, frenado automático o puertas."}
+![**Modos de falla (no es un mapa geográfico).** Cada punto es una queja de la muestra y las que
+describen fallas parecidas quedan cerca, sin importar dónde ocurrieron. Los colores son modos de
+falla encontrados en el texto, con sus palabras más típicas (en inglés) escritas sobre cada
+grupo.](img/fieldsignal/f2_mapa.png){fig-alt="Nube de puntos grises sobre fondo claro con grupos de colores etiquetados, cada uno un modo de falla como dirección asistida, transmisión, frenado automático o puertas; una nota aclara que no es un mapa geográfico."}
 
 ![**Anticipación.** Recalls detectados por el modelo: el círculo es la primera vez que la
 combinación entró en las 25 prioritarias del mes y el rombo es el recall; la línea es el tiempo
@@ -145,6 +146,15 @@ Diferencias pareadas por mes (IC 95 % bootstrap):
   recall tenía quejas: un sistema así complementa a los ingenieros, no los reemplaza.
 - **Privacidad desde la ingesta.** Redactar por reglas obliga a medir falsos positivos (una
   «MISS FIRE» no es un nombre) y a limitar lo que se publica.
+
+## Cómo se aplicaría en Chile y Latinoamérica
+
+La idea se traslada; los datos cambian. SERNAC publica los llamados a revisión como alertas de
+seguridad, pero no hay una descarga abierta de reclamos: el primer usuario sería un importador o
+una flota con sus garantías y órdenes de taller. Chile aporta los vehículos en circulación (INE,
+ANAC), algo que NHTSA no tiene, y las alertas de EE. UU. del mismo modelo global sirven como
+señal temprana. Propuesta con fuentes y hoja de ruta en
+[docs/chile_latam.md](https://github.com/[GITHUB_USER]/field-defect-early-warning/blob/main/docs/chile_latam.md).
 
 ## Límites
 
