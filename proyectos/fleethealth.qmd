@@ -1,32 +1,141 @@
 ---
 title: "FleetHealth"
-subtitle: "Riesgo de falla de componente en camiones"
-description: "Supervivencia y riesgo de falla de componentes con datos operacionales de camiones."
+subtitle: "Qué camiones revisar antes de que falle un componente"
+description: "Supervivencia y decisión de inspección por costo esperado con datos reales de camiones Scania, probadas en 5.045 camiones nunca vistos."
 ---
 
 [Mantener]{.tag}
 
-## Problema
+**Resultado clave:** [RESULTADO_CLAVE_P02]
 
-Una falla en ruta detiene el camión, y el mantenimiento por calendario cambia piezas sanas o
-llega tarde.
+::: {.callout-important}
+## Aviso
+
+Datos reales de Scania que sus autores anonimizaron y alteraron: no se sabe qué pieza es el
+componente ni qué mide cada variable. Los resultados describen patrones, no causas físicas.
+:::
+
+## En breve
+
+<!-- Bloques generados por `python -m fleethealth.docs --site <esta página>` en el repo
+truck-component-failure-risk, desde data/app/metrics.json. No editar a mano. -->
+<!-- results:tldr:start -->
+- **Dolor:** una falla del componente en ruta cuesta entre 200 y 500 unidades del desafío de Scania, contra 7 a 10 de una revisión innecesaria; revisar por edad no ayuda (Weibull de la flota: 57.836, más que no revisar: 56.100).
+- **Modelo:** Cox de riesgos proporcionales sobre variables de sensores hasta el punto de corte, elegido en validación y probado una vez en 5.045 camiones nunca vistos: costo **36.867** (34,3 % menos que no revisar; baseline logística 44.453). El mejor resultado publicado en el mismo conjunto es 36.724. El componente se desgasta (Weibull β = 2,40).
+- **Decisión:** revisar cuando el costo esperado de no hacerlo supera al de la revisión: 2.498 camiones, 111 de 142 fallas detectadas; con un taller más chico, seguir el mismo ranking hasta la capacidad.
+<!-- results:tldr:end -->
+
+## En palabras simples
+
+<!-- results:plain:start -->
+**El problema.** Si el componente falla en ruta, el camión se detiene y hay que
+reprogramar el transporte: según el desafío de Scania, eso cuesta entre 200 y 500 unidades,
+contra 7 a 10 de una revisión que resulta innecesaria. El mantenimiento por calendario cambia
+piezas sanas o llega tarde.
+
+**Lo habitual** es revisar por edad o por kilometraje, o no revisar hasta que algo falla.
+
+**Lo que hace FleetHealth.** Con las lecturas de los sensores de cada camión estima la
+probabilidad de que el componente falle en las próximas 6, 12, 24 o 48 unidades de tiempo, y
+recomienda revisar cuando el costo esperado de no hacerlo supera al de la revisión.
+
+**Resultado en camiones que el modelo nunca vio** (5.045 camiones): el costo total baja de 56.100 (no revisar nunca) a **36.867**
+(34,3 % menos). Se revisan 2.498
+camiones y se detectan 111 de 142 fallas. Revisar
+solo por edad (Weibull de la flota) cuesta 57.836, más que no
+revisar. El mejor resultado publicado en el mismo conjunto, con la misma tabla de costos, es
+36.724 (CatBoost; el modelo que esos autores eligieron en validación obtuvo
+37.733): este modelo queda a 0,4 % del mejor.
+<!-- results:plain:end -->
 
 ## Usuario y decisión
 
-Jefe de mantenimiento de flota: a qué camiones inspeccionar esta semana para minimizar el costo
-esperado.
+Un jefe de mantenimiento de flota decide en cada ronda qué camiones revisar, con un taller de
+capacidad limitada. Una revisión innecesaria cuesta poco; una falla en ruta, entre 20 y 70 veces
+más. El proyecto ordena los camiones por el ahorro esperado de revisarlos y recalcula la
+decisión con los costos y la capacidad de cada taller.
 
 ## Datos
 
-SCANIA Component X (researchdata.se, CC BY 4.0): lecturas operacionales, especificaciones y
-tiempos a la falla. Las variables están anonimizadas.
+SCANIA Component X Dataset (Scania CV AB y Stockholm University, SND, CC BY 4.0): lecturas de
+sensores de 33.641 camiones, sus especificaciones y las reparaciones de un componente del motor.
+La tabla de costos es la del desafío IDA 2024, definida por expertos de Scania.
+
+## Enfoque
+
+```{mermaid}
+flowchart LR
+  A[Lecturas, especificaciones<br/>y reparaciones] --> B[Variables al punto de corte<br/>solo lecturas pasadas]
+  B --> C[Supervivencia: Kaplan-Meier,<br/>Weibull, Cox]
+  B --> D[LightGBM, XGBoost AFT,<br/>Random Survival Forest]
+  C --> E[GroupKFold por camión,<br/>calibración en validación]
+  D --> E
+  E --> F[Menor costo esperado<br/>y capacidad del taller]
+  F --> G[Prueba, evaluada una vez]
+```
+
+## La app en cuatro gráficos
+
+La app ([demo en vivo]([DEMO_URL_P02])) ordena los camiones, deja cambiar los costos y la
+capacidad del taller, y explica el riesgo de cada camión. Las imágenes salen de `make figures`
+en el repo, con el mismo código de la app.
+
+![**Qué revisar.** Probabilidad de que el componente falle en cada ventana para los primeros
+camiones del ranking.](img/fleethealth/f2_riesgo.png){fig-alt="Mapa de calor con camiones en las filas y ventanas de falla en las columnas; las probabilidades más altas, en cobre, están en la ventana de las próximas 6 unidades."}
+
+![**Costo y capacidad.** Costo de la flota si el taller revisa los primeros k camiones: baja desde
+el costo de no revisar hasta el óptimo (estrella).](img/fleethealth/f3_costo.png){fig-alt="Curva de costo que baja desde unos 56 mil hasta unos 37 mil a medida que aumentan los camiones revisados, con una línea vertical en la capacidad de mil camiones."}
+
+![**Por qué este camión.** Aporte de cada característica al riesgo del primer camión frente al
+promedio de la flota.](img/fleethealth/f4_por_que.png){fig-alt="Gráfico de cascada horizontal con barras cobre que suben el riesgo y verdes que lo bajan, y un total de unas doce veces el riesgo promedio."}
+
+![**Vida del componente.** Proporción de camiones sin reparación según la edad, por tipo de
+camión, y la Weibull de la flota.](img/fleethealth/f1_supervivencia.png){fig-alt="Curvas de supervivencia escalonadas que caen con la edad, una por categoría de especificación, y una curva Weibull punteada."}
 
 ## Resultados
 
-[RESULTADO_CLAVE_P02]
+<!-- results:tables:start -->
+### Prueba: 5.045 camiones nunca vistos
+
+Costo del desafío IDA 2024 (menor es mejor); cada camión recibe la decisión de menor costo esperado con probabilidades calibradas en validación; prueba evaluada una vez.
+
+| Modelo | Costo en prueba | Inspecciones | AUC falla próxima | C de Uno (CV) |
+|---|--:|--:|--:|--:|
+| Cox de riesgos proporcionales (elegido en validación) | **36.867** | 2.498 | 0,698 | 0,641 |
+| Random Survival Forest | 40.955 | 2.421 | 0,660 | 0,489 |
+| Baseline: logística sobre la última lectura | 44.453 | 1.585 | 0,633 | 0,499 |
+| XGBoost survival:aft | 49.726 | 1.127 | 0,580 | 0,524 |
+| LightGBM multiclase | 51.344 | 964 | 0,581 | 0,503 |
+| Baseline: Weibull de flota (solo edad) | 57.836 | 2.416 | 0,434 | 0,265 |
+| Nunca inspeccionar | 56.100 | 0 | — | — |
+
+Resultados publicados en el mismo conjunto de prueba y con la misma tabla de costos ([Dimidov et al., 2026](https://arxiv.org/abs/2606.12486); no recalculados aquí, protocolos no idénticos):
+
+- Dimidov et al. 2026, CatBoost (el mejor en prueba): 36.724.
+- Dimidov et al. 2026, XGBoost (elegido en validación): 37.733.
+- Zhong y Wang 2024, Bi-LSTM: 39.123.
+- Parton et al. 2024, red de grafos: 47.612.
+- Carpentier et al. 2024, XGBoost: 49.671.
+<!-- results:tables:end -->
+
+## Lo que aprendí
+
+- **Los árboles no siempre ganan.** Con estos datos un modelo de Cox superó a LightGBM, XGBoost y
+  un Random Survival Forest en camiones nunca vistos. En parte, los árboles se apoyaron en cuándo
+  se tomó la lectura (edad, lecturas acumuladas) más que en el estado del componente.
+- **La decisión vale más que el modelo.** La regla de menor costo esperado, sin parámetros que
+  ajustar, rindió igual o mejor que un umbral afinado en validación.
+- **Dónde se corta importa.** Validación y prueba toman los camiones más cerca de la falla que un
+  corte uniforme; sin calibrar, las probabilidades no sirven para decidir.
+
+## Límites
+
+Datos anonimizados y alterados; una sola lectura por camión de prueba; discriminación modesta
+(AUC cercano a 0,70). El valor viene de la asimetría de costos: la mayoría de las revisiones
+encuentra un componente sano, como pretende la tabla de costos.
 
 ## Demo y código {.link-list}
 
 - Demo en vivo: [DEMO_URL_P02]
-- Respaldo estático: <https://[GITHUB_USER].github.io/truck-component-failure-risk/>
-- Código: <https://github.com/[GITHUB_USER]/truck-component-failure-risk>
+- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/truck-component-failure-risk/>
+- Código, reportes y model card: <https://github.com/[GITHUB_USER]/truck-component-failure-risk>
