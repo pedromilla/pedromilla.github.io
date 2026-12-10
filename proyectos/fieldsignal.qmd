@@ -1,38 +1,160 @@
 ---
 title: "FieldSignal"
 subtitle: "Señal temprana de defectos en campo"
-description: "Alertas tempranas de defectos a partir de quejas y recalls públicos de NHTSA."
+description: "Alertas tempranas y priorización de combinaciones marca-modelo-año-sistema a partir de quejas públicas de NHTSA, probadas contra recalls reales."
 ---
 
 [Servir]{.tag}
 
+**Resultado clave:** [RESULTADO_CLAVE_P01]
+
 ::: {.callout-important}
 ## Aviso
 
-Análisis histórico de demostración con datos públicos. No afirma la existencia de defectos en
+Análisis histórico de demostración con datos públicos de NHTSA. Una queja es un reporte no
+verificado: muchas quejas no prueban que exista un defecto, y este proyecto no afirma defectos de
 ninguna marca ni modelo.
 :::
 
-## Problema
+## En breve
 
-Un defecto sistémico se confirma meses después de las primeras quejas.
+<!-- Bloques generados por `python -m fieldsignal.docs --site <esta página>` en el repo
+field-defect-early-warning, desde reports/*.json. No editar a mano. -->
+<!-- results:tldr:start -->
+- **Dolor:** un defecto se confirma meses después de las primeras quejas, y un equipo de calidad solo puede revisar unas pocas de las 73.854 combinaciones marca-modelo-año-sistema con quejas.
+- **Modelo:** alertas por exceso de quejas (GLM + CUSUM) y LightGBM P(recall en 6 meses), probados contra los recalls reales de 2022-01 a 2026-05 sin mirar el futuro. Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses, contra 7,8 % del baseline de volumen (+5,0 pp, IC 95 % +1,6 pp a +8,2 pp) y 0,85 % al azar.
+- **Decisión:** priorizar con la probabilidad del modelo (o P x severidad si pesa el daño posible) y usar las alertas CUSUM como contexto, no para ordenar: rinden menos que el volumen. 37 modos de falla del texto explican de qué se quejan los conductores.
+<!-- results:tldr:end -->
+
+## En palabras simples
+
+<!-- results:plain:start -->
+**El problema.** Un defecto en un vehículo suele confirmarse meses después de las
+primeras quejas. NHTSA recibe cientos de miles de quejas y un equipo solo puede revisar unas
+pocas combinaciones al mes.
+
+**El método habitual** es mirar las que más quejas acumulan, o las que suben de golpe contra su
+propio pasado.
+
+**Lo que hace FieldSignal.** Calcula cuántas quejas serían normales para cada combinación
+(según su historia, la edad del vehículo y el resto de sus quejas), marca las que se salen de
+lo esperado y estima con un modelo la probabilidad de que llegue un recall en los 6 meses
+siguientes.
+
+**Resultado con datos reales (2022-01 a 2026-05).** Si el equipo revisa
+25 combinaciones al mes, con la probabilidad del modelo **12,8 %** de ellas
+tuvieron un recall en los 6 meses siguientes, contra 7,8 % del mejor método
+habitual y 0,85 % al azar. Las alertas de exceso de quejas por sí
+solas (5,0 %) no ordenan mejor que el método habitual. Y
+23,4 % de las combinaciones con recall tenían quejas: el resto
+(remolques, casas rodantes, equipos) no se puede anticipar con quejas.
+<!-- results:plain:end -->
 
 ## Usuario y decisión
 
-Ingeniero de calidad en campo o de garantías: qué combinaciones marca‑modelo‑año‑componente
-revisar primero, dada la capacidad semanal del equipo.
+Un ingeniero de calidad en campo o de garantías decide cada mes qué combinaciones de marca,
+modelo, año modelo y sistema revisar primero, con una capacidad limitada (por ejemplo, 25 al
+mes). El proyecto le entrega una lista ordenada, explica qué pesó en cada caso y muestra de qué
+se quejan los conductores.
 
 ## Datos
 
-Quejas y recalls de NHTSA ODI (datos públicos del gobierno de EE.UU.). Solo se muestran extractos
-breves de las narrativas, filtrados para eliminar datos personales.
+Quejas y recalls de NHTSA ODI (obras del gobierno de EE. UU., dominio público): 872.743 quejas de
+vehículos recibidas entre 2015 y 2026 y los recalls del mismo período. Los campos personales
+(ciudad, VIN, concesionario, nombre del conductor) nunca se leen; las narrativas se redactan con
+reglas y solo se muestran extractos de 200 caracteres como máximo.
+
+## Enfoque
+
+```{mermaid}
+flowchart LR
+  A[Quejas y recalls<br/>de NHTSA] --> B[Alcance, tipos,<br/>redacción de PII]
+  B --> C[Modos de falla<br/>MiniLM + BERTopic]
+  B --> D[Panel mensual por<br/>marca-modelo-año-sistema]
+  D --> E[Quejas esperadas<br/>GLM Poisson, solo pasado]
+  E --> F[Alertas CUSUM]
+  D --> G[LightGBM P recall<br/>en 6 meses]
+  F --> G
+  G --> H[Prioridad y top k<br/>por mes]
+  H --> I[Backtest contra recalls<br/>y baselines]
+```
+
+## La app en cuatro gráficos
+
+La app ([demo en vivo]([DEMO_URL_P01])) ordena las combinaciones del mes, permite buscar
+cualquier vehículo y explorar los modos de falla. Las imágenes salen de `make figures` en el
+repo, con el mismo código de la app, sin nombres de marcas.
+
+![**Quejas frente a lo esperado.** Una combinación con recall: barras de quejas por mes, la línea
+de quejas esperadas y su banda del 95 %, los meses en alerta (triángulos) y el mes del recall
+(línea punteada). La señal apareció muchos meses antes del
+recall.](img/fieldsignal/f1_serie.png){fig-alt="Barras grises de quejas mensuales que suben por encima de una banda sombreada de quejas esperadas en 2023; triángulos cobre marcan meses en alerta; una línea vertical punteada marca el recall a fines de 2024."}
+
+![**Modos de falla.** Cada punto es una queja de la muestra; las que describen fallas parecidas
+quedan cerca. Los colores son modos de falla encontrados en el texto, nombrados por sus palabras
+más típicas (en inglés).](img/fieldsignal/f2_mapa.png){fig-alt="Nube de puntos grises con grupos de colores bien separados, cada uno un modo de falla como dirección asistida, transmisión, frenado automático o puertas."}
+
+![**Anticipación.** Recalls detectados por el modelo: el círculo es la primera vez que la
+combinación entró en las 25 prioritarias del mes y el rombo es el recall; la línea es el tiempo
+que tuvo el equipo para actuar.](img/fieldsignal/f3_anticipacion.png){fig-alt="Filas con un círculo verde y un rombo cobre unidos por una línea; las distancias van de un mes a más de un año."}
+
+![**Precisión.** De las combinaciones revisadas cada mes, cuántas tuvieron recall en los 6 meses
+siguientes, según la capacidad del equipo. La línea punteada es el
+azar.](img/fieldsignal/f4_precision.png){fig-alt="Barras agrupadas por capacidad de 10, 25 y 50 combinaciones al mes; la barra cobre de LightGBM es la más alta en las tres; la CUSUM es la más baja."}
 
 ## Resultados
 
-[RESULTADO_CLAVE_P01]
+<!-- results:tables:start -->
+### Backtest contra recalls
+
+Meses de prueba 2022-01 a 2026-05; cada combinación cuenta solo antes de su recall; etiqueta: recall en los 6 meses siguientes; 3.691 recalls evaluados (751 graves: incendio, no conducir o estacionar afuera).
+
+| Método | Precisión@25 | Graves@25 | Recalls detectados | Anticipación mediana |
+|---|--:|--:|--:|--:|
+| LightGBM: P(recall en 6 meses) | 12,8 % | 3,8 % | 68 (1,8 %) | 5 meses |
+| Baseline: quejas de los últimos 3 meses | 7,8 % | 0,0 % | 46 (1,2 %) | 6 meses |
+| Baseline: z-score contra 12 meses | 7,7 % | 0,5 % | 108 (2,9 %) | 4 meses |
+| CUSUM sobre residuos del GLM | 5,0 % | 0,0 % | 15 (0,4 %) | 9 meses |
+| Prioridad = P x severidad | 9,4 % | 2,6 % | 57 (1,5 %) | 6 meses |
+
+Precisión según la capacidad de revisión:
+
+| Método | k = 10 | k = 25 | k = 50 |
+|---|--:|--:|--:|
+| LightGBM: P(recall en 6 meses) | 15,8 % | 12,8 % | 11,4 % |
+| Baseline: quejas de los últimos 3 meses | 10,0 % | 7,8 % | 6,4 % |
+| Baseline: z-score contra 12 meses | 8,1 % | 7,7 % | 6,8 % |
+| CUSUM sobre residuos del GLM | 5,1 % | 5,0 % | 3,8 % |
+| Prioridad = P x severidad | 6,8 % | 9,4 % | 8,6 % |
+
+Diferencias pareadas por mes (IC 95 % bootstrap):
+
+- LightGBM: P(recall en 6 meses) menos Baseline: quejas de los últimos 3 meses: +5,0 pp (+1,6 pp a +8,2 pp).
+- CUSUM sobre residuos del GLM menos Baseline: quejas de los últimos 3 meses: −2,8 pp (−4,8 pp a −1,1 pp).
+- Prioridad = P x severidad menos LightGBM: P(recall en 6 meses): −3,3 pp (−5,0 pp a −1,7 pp).
+- Base al azar: 0,85 %.
+<!-- results:tables:end -->
+
+## Lo que aprendí
+
+- **Las alertas por exceso no bastan para priorizar.** La CUSUM detecta alzas, pero una vez que
+  se enciende dura meses y llena el ranking de señales viejas: ordena peor que contar quejas.
+- **El modelo gana por contexto, no por alarma.** Lo que más pesa en la probabilidad de recall es
+  la edad del vehículo, el sistema y los recalls previos de la marca, más que el exceso del mes.
+- **La mayoría de los recalls no se ve en las quejas.** Solo una de cada cuatro combinaciones con
+  recall tenía quejas: un sistema así complementa a los ingenieros, no los reemplaza.
+- **Privacidad desde la ingesta.** Redactar por reglas obliga a medir falsos positivos (una
+  «MISS FIRE» no es un nombre) y a limitar lo que se publica.
+
+## Límites
+
+Quejas no verificadas y autoseleccionadas, sin exposición (vehículos en circulación); una
+instantánea de datos que NHTSA sigue revisando; precisión modesta en términos absolutos; y
+nombres de marcas en los rankings porque así se organizan las investigaciones, no porque haya
+un defecto establecido.
 
 ## Demo y código {.link-list}
 
 - Demo en vivo: [DEMO_URL_P01]
-- Respaldo estático: <https://[GITHUB_USER].github.io/field-defect-early-warning/>
-- Código: <https://github.com/[GITHUB_USER]/field-defect-early-warning>
+- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/field-defect-early-warning/>
+- Código, reportes y model card: <https://github.com/[GITHUB_USER]/field-defect-early-warning>
