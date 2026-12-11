@@ -1,31 +1,121 @@
 ---
 title: "EnergyLens"
-subtitle: "Eficiencia energética de flota mixta"
-description: "Consumo normalizado por ruta, clima y tráfico, e idoneidad para electrificar."
+subtitle: "A quién capacitar y qué autos electrificar"
+description: "Consumo esperado por viaje descontando ruta, clima y vehículo, e idoneidad para reemplazo eléctrico, con datos reales de 384 autos de Ann Arbor."
 ---
 
 [Operar]{.tag}
 
-## Problema
+**Resultado clave:** [RESULTADO_CLAVE_P08]
 
-Sin normalizar por ruta, clima y tráfico no se distingue a un conductor ineficiente de una ruta
-difícil, ni se sabe qué vehículos conviene electrificar.
+::: {.callout-important}
+## Aviso
+
+Son autos particulares de Ann Arbor (Vehicle Energy Dataset, Universidad de Michigan), no una
+flota comercial. Nunca se muestra un recorrido GPS individual: solo zonas con 5 o más viajes de
+3 o más autos, tras recortar 300 m al inicio y al final de cada viaje.
+:::
+
+## En breve
+
+<!-- Bloques generados por `python -m energylens.docs --site <esta página>` en el repo
+fleet-energy-efficiency, desde data/app/metrics.json. No editar a mano. -->
+<!-- results:tldr:start -->
+- **Dolor:** el consumo de un auto depende de la ruta, el tráfico, el clima y el vehículo, no solo de quien maneja; los L/100 km sin normalizar culpan a quien hace las rutas difíciles y no dicen qué autos electrificar.
+- **Modelo:** LightGBM cuantílico del consumo esperado de cada viaje a partir de variables físicas (VED, 32.552 viajes de 384 autos). En viajes posteriores (sep-nov 2018) se equivoca **0,88 L/100 km**, frente a 1,42 del promedio del propio auto (38 % menos; IC 95 % de la diferencia −0,63 a −0,46). SHAP separa cada viaje en ruta, clima, manejo y vehículo.
+- **Decisión:** capacitar a los 39 de 158 autos cuyo manejo suma consumo con 95 % de confianza. La autonomía no es el límite para estos autos particulares (mediana de autonomía necesaria: 83 km); un eléctrico ahorra 44 USD por 1.000 km frente a un auto a gasolina, pero 7,7 frente a un híbrido, y con la red de Michigan de 2018 emitiría más CO2 que 34 de 77 híbridos: electrificar primero los de gasolina.
+<!-- results:tldr:end -->
 
 ## Usuario y decisión
 
-Gerente de flota: a quién capacitar y qué vehículos son aptos para reemplazo eléctrico.
+Un gerente de flota quiere bajar el gasto en combustible. Necesita saber qué parte del consumo
+depende de quien maneja (para capacitar) y qué parte de la ruta, el tráfico, el clima o el
+vehículo (que la capacitación no cambia), y qué autos podría reemplazar un eléctrico sin quedarse
+corto de autonomía.
 
 ## Datos
 
-Vehicle Energy Dataset (VED, Apache 2.0): 383 autos particulares en Ann Arbor, nov‑2017 a
-nov‑2018. Nunca se muestran trazas GPS individuales; solo agregados por zona.
+Vehicle Energy Dataset (VED; G. S. Oh, D. J. LeBlanc y H. Peng, Universidad de Michigan; licencia
+Apache 2.0): series por viaje de 384 autos entre noviembre de 2017 y noviembre de 2018, con
+velocidad, GPS, señales del motor y la batería y temperatura exterior. Los supuestos del
+reemplazo eléctrico citan a la EPA, la EIA y el BLS de EE. UU.
+
+## Enfoque
+
+```{mermaid}
+flowchart LR
+  A[Muestras VED<br/>por viaje] --> B[Física por viaje: combustible,<br/>energía cinética, ralentí, paradas]
+  A --> C[Privacidad: recorte de 300 m,<br/>celdas H3 con 5+ viajes y 3+ autos]
+  B --> D[LightGBM cuantílico<br/>vs promedio del auto y lineal]
+  D --> E[SHAP: ruta, clima,<br/>manejo, vehículo]
+  E --> F[A quién capacitar]
+  B --> G[Días cubiertos por la autonomía,<br/>ahorro y CO2]
+  G --> H[Qué autos electrificar]
+```
+
+## La app en cuatro gráficos
+
+La app ([demo en vivo]([DEMO_URL_P08])) muestra el consumo por zona, explica cada viaje, ordena
+los autos cuyo manejo suma consumo y recalcula la electrificación con otros supuestos. Las
+imágenes salen de `make figures` en el repo, con el mismo código de la app.
+
+![**Dónde se gasta más.** Consumo por zona de Ann Arbor frente a la mediana: verde petróleo
+por debajo, cobre por encima.](img/energylens/f1_mapa.png){fig-alt="Mapa de Ann Arbor cubierto de hexágonos; los de consumo alto, en cobre, abundan en el centro y los de consumo bajo, en verde petróleo, hacia los bordes."}
+
+![**Por qué este viaje.** Del consumo esperado de la flota al de un viaje, sumando ruta, clima,
+manejo y vehículo, frente al consumo real.](img/energylens/f2_cascada.png){fig-alt="Gráfico de cascada que parte en 9,5 L/100 km, sube 4,2 por el manejo y 3,4 por el vehículo hasta 17,0 esperados, junto a 16,0 reales."}
+
+![**A quién capacitar.** Aporte medio del manejo de cada auto al consumo, con su intervalo del
+95 %; en cobre, los que tienen evidencia clara.](img/energylens/f3_capacitar.png){fig-alt="Gráfico de puntos con intervalos horizontales; casi todos los puntos, en cobre, quedan a la derecha de cero."}
+
+![**Qué autos electrificar.** Autonomía que necesitaría cada auto frente a su ahorro anual; la
+línea punteada es la autonomía del eléctrico de referencia.](img/energylens/f4_electrificar.png){fig-alt="Gráfico de burbujas: casi todos los autos quedan a la izquierda de la línea de 243 km; los de gasolina, en cobre, ahorran más que los híbridos, en verde petróleo."}
 
 ## Resultados
 
-[RESULTADO_CLAVE_P08]
+<!-- results:tables:start -->
+### Viajes posteriores de autos conocidos (3.157 viajes, 201 autos, sep-nov 2018)
+
+| Modelo | MAE (L/100 km) | MAPE | Cobertura P10-P90 (meta 80 %) | Ancho del intervalo |
+|---|--:|--:|--:|--:|
+| **LightGBM cuantílico (P10/P50/P90)** | 0,88 | 10,9 % | 74,1 % | 2,59 |
+| LightGBM, intervalo ensanchado en jul-ago (conformal) | 0,88 | 10,9 % | 84,9 % | 3,20 |
+| Baseline: promedio del propio auto | 1,42 | 17,0 % | 79,8 % | 4,33 |
+| Baseline: lineal (distancia, temperatura, tipo) | 2,03 | 24,8 % | 83,8 % | 7,17 |
+
+### Autos nunca vistos (GroupKFold de 5 por auto, período de entrenamiento)
+
+| Modelo | MAE (L/100 km) | MAPE | Cobertura P10-P90 (meta 80 %) | Ancho del intervalo |
+|---|--:|--:|--:|--:|
+| **LightGBM cuantílico (P10/P50/P90)** | 1,19 | 13,2 % | 63,3 % | 2,65 |
+| Baseline: promedio del tipo de auto | 2,32 | 25,6 % | 79,9 % | 6,98 |
+| Baseline: lineal (distancia, temperatura, tipo) | 2,29 | 25,3 % | 79,8 % | 7,17 |
+
+### Reemplazo eléctrico (medianas, supuestos por defecto, distancias escaladas)
+
+| Tipo | Autos | Aptos (95 % de los días) | Ahorro, USD/1.000 km | CO2 evitado, kg/1.000 km | El eléctrico emite más CO2 |
+|---|--:|--:|--:|--:|--:|
+| Gasolina (ICE) | 165 | 164 | 44,1 | 129,4 | 0 |
+| Híbrido (HEV) | 77 | 77 | 7,7 | 5,1 | 34 |
+<!-- results:tables:end -->
+
+## Lo que aprendí
+
+- **Normalizar cambia la conversación.** El vehículo explica más del consumo que el manejo; sin
+  descontarlo, la capacitación apuntaría a quien maneja autos grandes.
+- **La autonomía no siempre es el límite.** En autos particulares lo que decide es el consumo
+  actual: reemplazar un auto a gasolina ahorra varias veces más que reemplazar un híbrido.
+- **El intervalo también se evalúa.** El rango P10-P90 cubría menos de lo prometido; se corrigió
+  con un margen calibrado y se informan ambas cifras.
+
+## Límites
+
+Autos particulares de una sola ciudad; viajes recortados por la desidentificación; el «manejo» se
+mide por auto y también refleja el tráfico. Las cifras de electrificación no se trasladan a una
+flota comercial sin sus propias distancias diarias.
 
 ## Demo y código {.link-list}
 
 - Demo en vivo: [DEMO_URL_P08]
-- Respaldo estático: <https://[GITHUB_USER].github.io/fleet-energy-efficiency/>
-- Código: <https://github.com/[GITHUB_USER]/fleet-energy-efficiency>
+- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/fleet-energy-efficiency/>
+- Código, reportes y model card: <https://github.com/[GITHUB_USER]/fleet-energy-efficiency>
