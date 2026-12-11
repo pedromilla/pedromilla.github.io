@@ -137,6 +137,6 @@ persona. El CSV que se sube a la app se procesa en memoria y no se guarda.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: https://partsplanner.streamlit.app/
+- Demo en vivo: <https://partsplanner.streamlit.app/>
 - Respaldo estático (Python en el navegador): <https://pedromilla.github.io/spare-parts-demand-inventory/>
 - Código, reportes y model card: <https://github.com/pedromilla/spare-parts-demand-inventory>

@@ -135,6 +135,53 @@ main a:hover {
   font-size: 0.8rem;
 }
 
+// Hero (home, about): portrait next to the text, stacked on narrow screens.
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin: 0.5rem 0 1.5rem;
+}
+.hero-text {
+  flex: 1 1 22rem;
+}
+.portrait {
+  width: 11rem;
+  height: 11rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--surface-alt);
+}
+.cta .btn {
+  margin: 0.25rem 0.5rem 0.25rem 0;
+}
+
+// Demo cards: one list of links per project.
+.project-card ul {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+
+// CV built from cv/cv.yml by cv/cv.lua.
+.cv-headline p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--secondary);
+  margin-bottom: 0.25rem;
+}
+.cv-contact p,
+.cv-meta p {
+  color: var(--text-muted);
+}
+.cv-meta p {
+  margin-bottom: 0.4rem;
+}
+.cv-entry h3 {
+  font-size: 1.1rem;
+  margin: 1.1rem 0 0.15rem;
+}
+
 // Wide content scrolls inside its own region instead of the page.
 .table-scroll {
   overflow-x: auto;

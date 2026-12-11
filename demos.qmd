@@ -1,27 +1,65 @@
 ---
 title: "Demos"
-description: "Demos en vivo y respaldos estáticos de los cuatro proyectos."
+description: "Demos en vivo y respaldos estáticos de los cuatro proyectos: qué pregunta responde cada uno y dónde probarlo."
 ---
 
-Las apps en vivo corren en Streamlit Community Cloud y se duermen tras 12 horas sin tráfico.
-Si ves la pantalla de activación, espera unos segundos o usa el respaldo estático.
+Cada proyecto tiene una app en vivo (Streamlit Community Cloud) y un respaldo estático en GitHub
+Pages con los mismos gráficos. Las apps leen resultados precalculados: nunca entrenan modelos.
+Si una app estuvo 12 horas sin visitas se duerme; al abrirla, pulsa el botón para despertarla y
+espera unos segundos, o usa el respaldo.
 
-## PartsPlanner {.link-list}
+::: {.project-grid}
 
-- En vivo: https://partsplanner.streamlit.app/
-- Respaldo estático: <https://pedromilla.github.io/spare-parts-demand-inventory/>
+::: {.project-card}
+[Abastecer]{.tag}
 
-## FieldSignal {.link-list}
+### PartsPlanner
 
-- En vivo: https://fieldsignal.streamlit.app/
-- Respaldo estático: <https://pedromilla.github.io/field-defect-early-warning/>
+¿Cuánto stock tener de cada repuesto para cumplir el fill rate al menor costo?
 
-## FleetHealth {.link-list}
+- [App en vivo](https://partsplanner.streamlit.app/)
+- [Respaldo estático](https://pedromilla.github.io/spare-parts-demand-inventory/)
+- [Código](https://github.com/pedromilla/spare-parts-demand-inventory) ·
+  [caso completo](proyectos/partsplanner.qmd)
+:::
 
-- En vivo: https://fleethealth.streamlit.app/
-- Respaldo estático: <https://pedromilla.github.io/truck-component-failure-risk/>
+::: {.project-card}
+[Servir]{.tag}
 
-## EnergyLens {.link-list}
+### FieldSignal
 
-- En vivo: https://energylens.streamlit.app/
-- Respaldo estático: <https://pedromilla.github.io/fleet-energy-efficiency/>
+¿Qué combinaciones de marca, modelo, año y componente revisar este mes antes de un recall?
+
+- [App en vivo](https://fieldsignal.streamlit.app/)
+- [Respaldo estático](https://pedromilla.github.io/field-defect-early-warning/)
+- [Código](https://github.com/pedromilla/field-defect-early-warning) ·
+  [caso completo](proyectos/fieldsignal.qmd)
+:::
+
+::: {.project-card}
+[Mantener]{.tag}
+
+### FleetHealth
+
+¿Qué camiones revisar antes de que falle un componente, según el costo de cada error?
+
+- [App en vivo](https://fleethealth.streamlit.app/)
+- [Respaldo estático](https://pedromilla.github.io/truck-component-failure-risk/)
+- [Código](https://github.com/pedromilla/truck-component-failure-risk) ·
+  [caso completo](proyectos/fleethealth.qmd)
+:::
+
+::: {.project-card}
+[Operar]{.tag}
+
+### EnergyLens
+
+¿A quién capacitar en manejo eficiente y qué autos convendría electrificar?
+
+- [App en vivo](https://energylens.streamlit.app/)
+- [Respaldo estático](https://pedromilla.github.io/fleet-energy-efficiency/)
+- [Código](https://github.com/pedromilla/fleet-energy-efficiency) ·
+  [caso completo](proyectos/energylens.qmd)
+:::
+
+:::

@@ -1,0 +1,49 @@
+# English mirror of the site, its own Quarto project. Build both with scripts/render_site.py:
+# it renders the Spanish site, then this one into en/_site, and copies it to _site/en.
+# Reuses the Spanish SCSS. Quarto resolves "/" against en/, so the
+# portrait, the Spanish CV PDF and the project images (served by the Spanish build) are linked with
+# paths that climb out of en/ (../assets, ../../proyectos/img). Fonts are a copy of ../assets/fonts.
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/fonts/
+
+lang: en
+
+website:
+  title: "Pedro Milla"
+  description: "Mechanical engineering + data science so that vehicles and machines stop less."
+  site-url: "https://pedromilla.github.io/en"
+  navbar:
+    title: "Pedro Milla"
+    left:
+      - href: projects/index.qmd
+        text: Projects
+      - href: demos.qmd
+        text: Demos
+      - href: cv/index.qmd
+        text: CV
+      - href: tools.qmd
+        text: Tools
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+    right:
+      - href: ../index.html
+        text: Español
+        aria-label: "Versión del sitio en español"
+  page-footer:
+    left: "© 2026 Pedro Milla · Code under the MIT license"
+    right: "Made with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [default, ../styles/light.scss, ../styles/_tokens.scss]
+      dark: [default, ../styles/dark.scss, ../styles/_tokens.scss]
+    css: styles/fonts.css
+    respect-user-color-scheme: true
+    smooth-scroll: false
+    toc: false

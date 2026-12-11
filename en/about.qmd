@@ -1,0 +1,38 @@
+---
+title: "About"
+description: "Pedro Milla: twelve years in automotive after-sales and, since 2022, data, automation and BI for fleets, workshops and dealerships."
+---
+
+::: {.hero}
+<img src="../assets/img/pedro-milla.webp" alt="Portrait of Pedro Milla" class="portrait" width="176" height="176">
+
+::: {.hero-text}
+I'm Pedro Milla, an Engineer in Automotive Machinery and Vehicles (INACAP)
+with a Master's in Data Science (Universidad del Desarrollo). I live in Santiago, Chile.
+:::
+:::
+
+## From after-sales to data
+
+For twelve years I worked as a planning and service engineer at Kaufmann and Williamson Balfour
+Motors, leading Mercedes-Benz and BMW technical teams on efficiency, quality and profitability
+KPIs, with deep SAP (PM-MM) knowledge for workshop process control. Since 2022 I have worked with
+data: KPIs and automated reports for Andes Motor's dealer network, Power BI dashboards for
+Universidad Finis Terrae, a bibliometric analysis with Scopus data and, at Tattersall Leasing, ETL
+pipelines from SAP and dashboards for the workshop network.
+
+## What this portfolio does
+
+I use data science so that vehicles and machines stop less. The four projects follow the asset
+life cycle: operate, maintain, supply and serve. Each one starts from a concrete cost (a missing
+spare part, a failure nobody anticipated, a defect detected late, fuel burned for nothing),
+compares a model against an honest baseline and ends in a recommended decision with a public
+demo. The details are in [projects](projects/index.qmd) and in the [CV](cv/index.qmd).
+
+## What I'm looking for
+
+Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
+
+## What I'm working on now
+
+**Current project:** AI Engineer.

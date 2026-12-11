@@ -1,0 +1,198 @@
+# Single source of the CV, in Spanish (es) and English (en).
+# Read by cv.lua for the HTML pages (cv/index.qmd, en/cv/index.qmd) and by
+# scripts/build_cv_pdf.py for the PDFs. A value is either one text for both languages or a map
+# {es, en}. Texts are Markdown. Project results come from profile.yaml placeholders
+# ([RESULTADO_CLAVE_Pxx], [RESULTADO_CLAVE_Pxx_EN]), never typed by hand.
+cv:
+  name: "Pedro Milla Sanhueza"
+  headline:
+    es: "Data Analyst · Analytics Engineer · Automatización y BI operacional"
+    en: "Data Analyst · Analytics Engineer · Automation and operational BI"
+  contact:
+    - "Santiago, Chile"
+    - "[pedmilla@gmail.com](mailto:pedmilla@gmail.com)"
+    - "[linkedin.com/in/pedromilla](https://www.linkedin.com/in/pedromilla/)"
+    - "[github.com/pedromilla](https://github.com/pedromilla)"
+    - es: "[pedromilla.github.io](https://pedromilla.github.io)"
+      en: "[pedromilla.github.io/en](https://pedromilla.github.io/en/)"
+  sections:
+    - title: {es: "Perfil", en: "Profile"}
+      text:
+        es: >-
+          Ingeniero en Maquinaria y Vehículos Automotrices (INACAP) y Magíster en Data Science
+          (Universidad del Desarrollo). Doce años en planificación y servicio de postventa para
+          marcas premium y, desde 2022, análisis de datos, automatización y BI para flotas,
+          talleres y concesionarios. Uso ciencia de datos para que vehículos y máquinas paren
+          menos: pipelines automatizados, métricas claras y modelos comparados contra una línea
+          base honesta.
+        en: >-
+          Engineer in Automotive Machinery and Vehicles (INACAP) with a Master's in Data Science
+          (Universidad del Desarrollo). Twelve years in after-sales planning and service for
+          premium brands and, since 2022, data analysis, automation and BI for fleets, workshops
+          and dealerships. I use data science so that vehicles and machines stop less: automated
+          pipelines, clear metrics and models compared against an honest baseline.
+
+    - title: {es: "Proyectos de portafolio", en: "Portfolio projects"}
+      entries:
+        - role:
+            es: "[PartsPlanner](https://pedromilla.github.io/proyectos/partsplanner.html)"
+            en: "[PartsPlanner](https://pedromilla.github.io/en/projects/partsplanner.html)"
+          org: {es: "Demanda intermitente e inventario de repuestos", en: "Intermittent demand and spare-parts inventory"}
+          when: "2026"
+          bullets:
+            - {es: "Fill rate 88,8 % frente a 80,1 % del stock de seguridad normal, con un costo total 7,3 % menor, en demanda real fuera de muestra (2001-01 a 2002-03).", en: "Fill rate 88.8% vs 80.1% for the normal safety stock at 7.3% lower total cost, on real out-of-sample demand (2001-01 to 2002-03)."}
+        - role:
+            es: "[FieldSignal](https://pedromilla.github.io/proyectos/fieldsignal.html)"
+            en: "[FieldSignal](https://pedromilla.github.io/en/projects/fieldsignal.html)"
+          org: {es: "Señal temprana de defectos en campo con quejas públicas", en: "Early warning of field defects from public complaints"}
+          when: "2026"
+          bullets:
+            - {es: "Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026)", en: "Reviewing 25 combinations a month, 12.8% had a recall within 6 months vs 7.8% for the volume baseline (recalls 2022–2026)"}
+        - role:
+            es: "[FleetHealth](https://pedromilla.github.io/proyectos/fleethealth.html)"
+            en: "[FleetHealth](https://pedromilla.github.io/en/projects/fleethealth.html)"
+          org: {es: "Riesgo de falla de componente en camiones", en: "Component failure risk in trucks"}
+          when: "2026"
+          bullets:
+            - {es: "Costo de mantenimiento 34,3 % menor que no revisar en 5.045 camiones nunca vistos (36.867 frente a 56.100), al nivel del mejor resultado publicado", en: "Maintenance cost 34.3% below never inspecting on 5,045 unseen trucks (36,867 vs 56,100), on par with the best published result"}
+        - role:
+            es: "[EnergyLens](https://pedromilla.github.io/proyectos/energylens.html)"
+            en: "[EnergyLens](https://pedromilla.github.io/en/projects/energylens.html)"
+          org: {es: "Consumo por viaje e idoneidad para electrificar", en: "Trip fuel use and EV suitability"}
+          when: "2026"
+          bullets:
+            - {es: "Consumo esperado por viaje con un error de 0,88 L/100 km en viajes posteriores, 38 % menos que el promedio de cada auto (1,42), separando manejo de ruta, clima y vehículo", en: "Expected trip fuel use within 0.88 L/100 km on later trips, 38% below each car's own average (1.42), separating driving from route, weather and vehicle"}
+
+    - title: {es: "Experiencia en datos y proyectos analíticos", en: "Data and analytics experience"}
+      entries:
+        - role: {es: "Analista de Servicio (Data & BI Analyst)", en: "Service Analyst (Data & BI Analyst)"}
+          org: "Tattersall Leasing"
+          when: {es: "enero 2025 – agosto 2026", en: "January 2025 – August 2026"}
+          bullets:
+            - es: >-
+                Automaticé pipelines ETL desde múltiples transacciones de SAP con Python (pandas,
+                openpyxl), reduciendo el tiempo de generación de reportes en más del 80 %.
+              en: >-
+                Automated ETL pipelines from several SAP transactions with Python (pandas,
+                openpyxl), cutting report generation time by more than 80%.
+            - es: >-
+                Desarrollé un sistema en Python que monitorea carpetas de Outlook, detecta correos
+                por asunto, consolida archivos de inventario y actualiza un registro maestro,
+                eliminando un proceso 100 % manual.
+              en: >-
+                Built a Python system that watches Outlook folders, detects emails by subject,
+                consolidates inventory files and updates a master record, removing a fully manual
+                process.
+            - es: >-
+                Construí dashboards en Power BI para los KPIs operativos de la red de talleres:
+                días-taller, siniestralidad de flotas, motivos de ingreso, control de costos y
+                cumplimiento de metas financieras.
+              en: >-
+                Built Power BI dashboards for the workshop network's operating KPIs: workshop
+                days, fleet claims, service reasons, cost control and financial targets.
+            - es: >-
+                Realicé análisis exploratorios y estadísticos de flotas para identificar patrones de
+                gasto y siniestralidad, con hallazgos accionables para el área de servicios.
+              en: >-
+                Ran exploratory and statistical analyses of fleets to find spending and claim
+                patterns, with actionable findings for the service area.
+        - role: {es: "Analista de Datos y Visualización", en: "Data and Visualization Analyst"}
+          org: "Universidad Finis Terrae"
+          when: {es: "junio – agosto 2024", en: "June – August 2024"}
+          bullets:
+            - es: >-
+                Transformé registros crudos de investigación en tableros dinámicos de Power BI para
+                la Dirección de Investigación, con visualizaciones geoespaciales de indicadores
+                académicos clave.
+              en: >-
+                Turned raw research records into dynamic Power BI dashboards for the Research
+                Office, including geospatial views of key academic indicators.
+            - es: "Optimicé la comunicación de métricas institucionales con reportes ejecutivos en Python y Power BI."
+              en: "Improved how institutional metrics are communicated with executive reports in Python and Power BI."
+        - role: {es: "Data Scientist / Analista Bibliométrico", en: "Data Scientist / Bibliometric Analyst"}
+          org: {es: "Proyecto de Educación Superior", en: "Higher-education project"}
+          when: {es: "marzo – septiembre 2023", en: "March – September 2023"}
+          bullets:
+            - es: >-
+                Desarrollé un análisis bibliométrico de la producción científica en Ciencias
+                Sociales en Chile, procesando datos de Scopus con Python para identificar
+                tendencias, colaboraciones y subáreas relevantes.
+              en: >-
+                Developed a bibliometric analysis of social-science research output in Chile,
+                processing Scopus data with Python to find trends, collaborations and relevant
+                subfields.
+        - role:
+            es: "Ingeniero de Proyectos / Analista de Procesos (Process & Data Analyst)"
+            en: "Project Engineer / Process & Data Analyst"
+          org: "Andes Motor – Grupo Kaufmann"
+          when: {es: "marzo – diciembre 2022", en: "March – December 2022"}
+          bullets:
+            - es: "Diseñé KPIs y reportes automatizados para monitorear el desempeño de la red de concesionarios del grupo."
+              en: "Designed KPIs and automated reports to monitor the group's dealer network performance."
+            - es: >-
+                Implementé procesos de calidad de servicio bajo estándares corporativos, con SAP
+                (PM-MM) como herramienta central de control operativo y análisis.
+              en: >-
+                Implemented service-quality processes under corporate standards, with SAP (PM-MM)
+                as the core tool for operational control and analysis.
+
+    - title: {es: "Trayectoria previa en postventa", en: "Earlier after-sales career"}
+      entries:
+        - role: {es: "Ingeniero de Planificación y Servicio", en: "Planning and Service Engineer"}
+          org: "Kaufmann SA / Williamson Balfour Motors"
+          when: {es: "diciembre 2009 – febrero 2022 (12 años)", en: "December 2009 – February 2022 (12 years)"}
+          bullets:
+            - es: >-
+                Lideré equipos técnicos de servicio para marcas premium (Mercedes-Benz, BMW),
+                gestionando la operación diaria con KPIs de eficiencia, calidad y rentabilidad.
+              en: >-
+                Led technical service teams for premium brands (Mercedes-Benz, BMW), running daily
+                operations on efficiency, quality and profitability KPIs.
+            - es: >-
+                Enlace técnico avanzado con fábrica internacional, con dominio de SAP (PM-MM) para
+                el control de procesos de taller y postventa.
+              en: >-
+                Advanced technical liaison with the international factory, with deep SAP (PM-MM)
+                knowledge for workshop and after-sales process control.
+
+    - title: {es: "Formación", en: "Education"}
+      entries:
+        - role: {es: "Magíster en Data Science", en: "Master's in Data Science"}
+          org: "Universidad del Desarrollo"
+          when: {es: "enero 2023", en: "January 2023"}
+        - role: {es: "Diplomado en Big Data y Machine Learning", en: "Diploma in Big Data and Machine Learning"}
+          org: "Pontificia Universidad Católica de Chile"
+          when: {es: "septiembre 2021", en: "September 2021"}
+        - role: {es: "Diplomado en Big Data y Ciencia de Datos", en: "Diploma in Big Data and Data Science"}
+          org: "Pontificia Universidad Católica de Chile"
+          when: {es: "diciembre 2020", en: "December 2020"}
+        - role: {es: "Ingeniero en Maquinaria y Vehículos Automotrices", en: "Engineer in Automotive Machinery and Vehicles"}
+          org: "INACAP"
+          when: {es: "julio 2009", en: "July 2009"}
+
+    - title: {es: "Habilidades técnicas", en: "Technical skills"}
+      items:
+        - es: "**Programación:** Python (pandas, Polars, NumPy, scikit-learn, LightGBM, TensorFlow, openpyxl, win32com) y R (dplyr, ggplot2)."
+          en: "**Programming:** Python (pandas, Polars, NumPy, scikit-learn, LightGBM, TensorFlow, openpyxl, win32com) and R (dplyr, ggplot2)."
+        - es: "**Análisis:** machine learning, series de tiempo y demanda intermitente, análisis de supervivencia, NLP."
+          en: "**Analysis:** machine learning, time series and intermittent demand, survival analysis, NLP."
+        - es: "**Visualización y apps:** Power BI, Excel, Plotly, Bokeh, Matplotlib, Streamlit, Quarto."
+          en: "**Visualization and apps:** Power BI, Excel, Plotly, Bokeh, Matplotlib, Streamlit, Quarto."
+        - es: "**Ingeniería y calidad:** pipelines ETL, contratos de datos (pandera), pytest, ruff, GitHub Actions; SAP (PM-MM)."
+          en: "**Engineering and quality:** ETL pipelines, data contracts (pandera), pytest, ruff, GitHub Actions; SAP (PM-MM)."
+
+    - title: {es: "Certificaciones", en: "Certifications"}
+      items:
+        - es: "Especialización en Machine Learning · IT Academy by KIBERNUM · noviembre 2025"
+          en: "Machine Learning Specialization · IT Academy by KIBERNUM · November 2025"
+        - es: "Certificado de Análisis de Datos de Google · Coursera · diciembre 2024"
+          en: "Google Data Analytics Certificate · Coursera · December 2024"
+        - es: "Building and Deploying ML Solutions with Vertex AI · Google Cloud Skills Boost · agosto 2022"
+          en: "Building and Deploying ML Solutions with Vertex AI · Google Cloud Skills Boost · August 2022"
+        - es: "Automotive Technician BMW · BMW Group · diciembre 2018"
+          en: "Automotive Technician BMW · BMW Group · December 2018"
+
+    - title: {es: "Idiomas", en: "Languages"}
+      items:
+        - es: "Inglés intermedio · Instituto Chileno Británico · septiembre 2015"
+          en: "English, intermediate · Instituto Chileno Británico · September 2015"

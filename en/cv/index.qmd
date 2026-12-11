@@ -1,0 +1,18 @@
+---
+title: "CV"
+description: "Pedro Milla's CV: data, automation and BI for automotive after-sales, fleets and spare parts."
+cv-lang: en
+metadata-files: [../../cv/cv.yml]
+filters: [../../cv/cv.lua]
+resources: [pedro-milla-cv-en.pdf]
+---
+
+<!-- Content comes from cv/cv.yml (filter cv/cv.lua); the PDF from scripts/build_cv_pdf.py. -->
+
+::: {.link-list}
+- [Download the CV as PDF](pedro-milla-cv-en.pdf) (2 pages)
+- [Versión en español](../../cv/index.html)
+:::
+
+::: {#cv}
+:::

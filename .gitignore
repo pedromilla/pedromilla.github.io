@@ -1,4 +1,7 @@
 /.quarto/
+/en/.quarto/
+/en/.gitignore
+/en/_site/
 /_site/
 **/*.quarto_ipynb
 .DS_Store

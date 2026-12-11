@@ -116,6 +116,6 @@ flota comercial sin sus propias distancias diarias.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: https://energylens.streamlit.app/
+- Demo en vivo: <https://energylens.streamlit.app/>
 - Respaldo estático (reporte Quarto): <https://pedromilla.github.io/fleet-energy-efficiency/>
 - Código, reportes y model card: <https://github.com/pedromilla/fleet-energy-efficiency>

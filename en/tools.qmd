@@ -1,0 +1,42 @@
+---
+title: "Tools"
+description: "The tools used in the code of the four portfolio projects, and where each one is used."
+---
+
+Only tools used in this portfolio's code are listed, with the project that uses them. Work
+experience (Power BI, SAP, Excel and others) is in the [CV](cv/index.qmd).
+
+## Data
+
+- **Python 3.11/3.12**, NumPy and PyArrow (Parquet) in every project.
+- **pandas** (PartsPlanner, FleetHealth, EnergyLens) and **Polars** (FieldSignal, FleetHealth,
+  EnergyLens).
+- **pandera**: data contracts at each stage of the four pipelines.
+- **H3**: hexagon aggregation to publish the map without individual traces (EnergyLens).
+
+## Modeling
+
+- **statsforecast**: Croston, SBA, TSB and ADIDA for intermittent demand (PartsPlanner).
+- **SciPy**: distributions and simulation (PartsPlanner, FieldSignal, FleetHealth).
+- **scikit-learn**: leak-free validation and baseline models (FieldSignal, FleetHealth,
+  EnergyLens).
+- **LightGBM**: alert ranking, failure risk and quantile fuel use with SHAP contributions
+  (FieldSignal, FleetHealth, EnergyLens).
+- **XGBoost**, **lifelines** and **scikit-survival**: survival analysis (FleetHealth).
+- **sentence-transformers**, **BERTopic**, **UMAP** and **HDBSCAN**: topics in complaint texts
+  (FieldSignal).
+
+## Visualization and apps
+
+- **Plotly** for every chart; **pydeck** for the hexagon map (EnergyLens).
+- **Streamlit**: the four live apps, on Streamlit Community Cloud.
+- **stlite**: static backup that runs Streamlit in the browser (PartsPlanner).
+- **Quarto**: static backups (FieldSignal, FleetHealth, EnergyLens), this site and the PDF CV
+  (Typst).
+- **kaleido**: chart export to PNG for the READMEs and this site.
+
+## Quality and delivery
+
+- **pytest** with Streamlit's **AppTest**, and **ruff** for style and common errors.
+- **GitHub Actions**: continuous integration and publishing to GitHub Pages.
+- **Make**: `make all` reproduces each project end to end.

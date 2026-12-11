@@ -1,11 +1,24 @@
 ---
 title: "Pedro Milla"
 subtitle: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
-description: "Portafolio de ciencia de datos aplicada a automotriz, maquinaria y repuestos."
+description: "Portafolio de ciencia de datos aplicada a automotriz, maquinaria y repuestos: cuatro proyectos con modelo contra baseline, decisión recomendada y demo pública."
 ---
 
-Analista Data Scientist con formación de Ingeniero Mecánico Automotriz y máster en Data Science
-(Universidad del Desarrollo). Busco [TIPO_DE_ROL] en Santiago, Chile.
+::: {.hero}
+<img src="assets/img/pedro-milla.webp" alt="Retrato de Pedro Milla" class="portrait" width="176" height="176">
+
+::: {.hero-text}
+Ingeniero en Maquinaria y Vehículos Automotrices (INACAP) y Magíster en Data
+Science (Universidad del Desarrollo), con 15 años entre la postventa automotriz y los
+datos. Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer en Santiago, Chile.
+
+::: {.cta}
+[Ver proyectos](proyectos/index.qmd){.btn .btn-primary}
+[Probar las demos](demos.qmd){.btn .btn-outline-secondary}
+[CV en PDF](cv/pedro-milla-cv-es.pdf){.btn .btn-outline-secondary}
+:::
+:::
+:::
 
 ## Cuatro proyectos, un ciclo de vida del activo
 

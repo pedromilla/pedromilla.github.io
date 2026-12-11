@@ -1,20 +1,18 @@
 ---
 title: "CV"
-description: "Currículum de Pedro Milla."
+description: "CV de Pedro Milla: datos, automatización y BI para postventa automotriz, flotas y repuestos."
+cv-lang: es
+metadata-files: [cv.yml]
+filters: [cv.lua]
+resources: [pedro-milla-cv-es.pdf]
 ---
 
-[Descargar CV en PDF]([URL_CV_PDF])
+<!-- El contenido sale de cv/cv.yml (filtro cv/cv.lua); el PDF, de scripts/build_cv_pdf.py. -->
 
-## Perfil
+::: {.link-list}
+- [Descargar CV en PDF](pedro-milla-cv-es.pdf) (2 páginas)
+- [English version](../en/cv/index.qmd)
+:::
 
-Analista Data Scientist con formación de Ingeniero Mecánico Automotriz. [AÑOS_EXPERIENCIA] años
-de experiencia. Santiago, Chile.
-
-## Formación
-
-- Máster en Data Science — Universidad del Desarrollo
-- Ingeniería Mecánica Automotriz — [UNIVERSIDAD_PREGRADO]
-
-## Experiencia
-
-[EXPERIENCIA]
+::: {#cv}
+:::

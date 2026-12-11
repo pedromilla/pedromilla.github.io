@@ -136,6 +136,6 @@ encuentra un componente sano, como pretende la tabla de costos.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: https://fleethealth.streamlit.app/
+- Demo en vivo: <https://fleethealth.streamlit.app/>
 - Respaldo estático (reporte Quarto): <https://pedromilla.github.io/truck-component-failure-risk/>
 - Código, reportes y model card: <https://github.com/pedromilla/truck-component-failure-risk>

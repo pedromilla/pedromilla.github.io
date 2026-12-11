@@ -1,0 +1,15 @@
+---
+title: "Contact"
+description: "How to reach Pedro Milla: email, LinkedIn and GitHub, no forms."
+---
+
+No forms: write to me directly.
+
+::: {.link-list}
+- Email: <pedmilla@gmail.com>
+- LinkedIn: <https://www.linkedin.com/in/pedromilla/>
+- GitHub: <https://github.com/pedromilla>
+- CV: [PDF in English](cv/pedro-milla-cv-en.pdf) · [PDF en español](../cv/pedro-milla-cv-es.pdf)
+:::
+
+Location: Santiago, Chile.

@@ -1,8 +1,14 @@
 project:
   type: website
   output-dir: _site
+  # en/ is its own Quarto project (English mirror): scripts/render_site.py builds both.
+  render:
+    - "*.qmd"
+    - "proyectos/*.qmd"
+    - "cv/*.qmd"
   resources:
     - assets/fonts/
+    - assets/img/
 
 lang: es
 
@@ -25,6 +31,10 @@ website:
         text: Sobre mí
       - href: contacto.qmd
         text: Contacto
+    right:
+      - href: /en/
+        text: English
+        aria-label: "English version of the site"
   page-footer:
     left: "© 2026 Pedro Milla · Código bajo licencia MIT"
     right: "Hecho con [Quarto](https://quarto.org)"

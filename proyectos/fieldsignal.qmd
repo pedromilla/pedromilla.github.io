@@ -165,6 +165,6 @@ un defecto establecido.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: https://fieldsignal.streamlit.app/
+- Demo en vivo: <https://fieldsignal.streamlit.app/>
 - Respaldo estático (reporte Quarto): <https://pedromilla.github.io/field-defect-early-warning/>
 - Código, reportes y model card: <https://github.com/pedromilla/field-defect-early-warning>

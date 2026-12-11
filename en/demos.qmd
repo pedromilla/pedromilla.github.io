@@ -1,0 +1,65 @@
+---
+title: "Demos"
+description: "Live demos and static backups of the four projects: the question each one answers and where to try it."
+---
+
+Each project has a live app (Streamlit Community Cloud) and a static backup on GitHub Pages with
+the same charts. The apps read precomputed results: they never train models. An app that had no
+visits for 12 hours goes to sleep; when you open it, press the button to wake it up and wait a few
+seconds, or use the backup. The apps are in Spanish.
+
+::: {.project-grid}
+
+::: {.project-card}
+[Supply]{.tag}
+
+### PartsPlanner
+
+How much stock to hold for each spare part to meet the fill rate at the lowest cost?
+
+- [Live app](https://partsplanner.streamlit.app/)
+- [Static backup](https://pedromilla.github.io/spare-parts-demand-inventory/)
+- [Code](https://github.com/pedromilla/spare-parts-demand-inventory) ·
+  [case study](projects/partsplanner.qmd)
+:::
+
+::: {.project-card}
+[Serve]{.tag}
+
+### FieldSignal
+
+Which make, model, year and component combinations to review this month, before a recall?
+
+- [Live app](https://fieldsignal.streamlit.app/)
+- [Static backup](https://pedromilla.github.io/field-defect-early-warning/)
+- [Code](https://github.com/pedromilla/field-defect-early-warning) ·
+  [case study](projects/fieldsignal.qmd)
+:::
+
+::: {.project-card}
+[Maintain]{.tag}
+
+### FleetHealth
+
+Which trucks to inspect before a component fails, given the cost of each mistake?
+
+- [Live app](https://fleethealth.streamlit.app/)
+- [Static backup](https://pedromilla.github.io/truck-component-failure-risk/)
+- [Code](https://github.com/pedromilla/truck-component-failure-risk) ·
+  [case study](projects/fleethealth.qmd)
+:::
+
+::: {.project-card}
+[Operate]{.tag}
+
+### EnergyLens
+
+Whom to coach on efficient driving, and which cars would be worth electrifying?
+
+- [Live app](https://energylens.streamlit.app/)
+- [Static backup](https://pedromilla.github.io/fleet-energy-efficiency/)
+- [Code](https://github.com/pedromilla/fleet-energy-efficiency) ·
+  [case study](projects/energylens.qmd)
+:::
+
+:::

@@ -1,23 +1,42 @@
 ---
 title: "Herramientas"
-description: "Herramientas usadas en los proyectos del portafolio."
+description: "Las herramientas usadas en el código de los cuatro proyectos del portafolio, y en cuál se usa cada una."
 ---
 
-Solo se listan herramientas usadas en código de este portafolio. La lista crece con cada
-proyecto.
+Solo aparecen herramientas usadas en el código de este portafolio, con el proyecto donde se usan.
+La experiencia laboral (Power BI, SAP, Excel y otras) está en el [CV](cv/index.qmd).
 
-## Datos y modelado
+## Datos
 
-- Python, NumPy, pandas
-- pandera (contratos de datos)
+- **Python 3.11/3.12**, NumPy y PyArrow (Parquet) en todos los proyectos.
+- **pandas** (PartsPlanner, FleetHealth, EnergyLens) y **Polars** (FieldSignal, FleetHealth,
+  EnergyLens).
+- **pandera**: contratos de datos en cada etapa de los cuatro pipelines.
+- **H3**: agregación espacial en hexágonos para publicar el mapa sin trazas individuales
+  (EnergyLens).
+
+## Modelado
+
+- **statsforecast**: Croston, SBA, TSB y ADIDA para demanda intermitente (PartsPlanner).
+- **SciPy**: distribuciones y simulación (PartsPlanner, FieldSignal, FleetHealth).
+- **scikit-learn**: validación sin fuga y modelos base (FieldSignal, FleetHealth, EnergyLens).
+- **LightGBM**: ranking de alertas, riesgo de falla y consumo por cuantiles con aportes SHAP
+  (FieldSignal, FleetHealth, EnergyLens).
+- **XGBoost**, **lifelines** y **scikit-survival**: análisis de supervivencia (FleetHealth).
+- **sentence-transformers**, **BERTopic**, **UMAP** y **HDBSCAN**: temas en textos de quejas
+  (FieldSignal).
 
 ## Visualización y apps
 
-- Plotly
-- Streamlit
-- Quarto
+- **Plotly** en todos los gráficos; **pydeck** para el mapa de hexágonos (EnergyLens).
+- **Streamlit**: las cuatro apps en vivo, en Streamlit Community Cloud.
+- **stlite**: respaldo estático que corre Streamlit en el navegador (PartsPlanner).
+- **Quarto**: respaldos estáticos (FieldSignal, FleetHealth, EnergyLens), este sitio y el CV en
+  PDF (Typst).
+- **kaleido**: exportación de gráficos a PNG para los README y este sitio.
 
-## Calidad e integración continua
+## Calidad y entrega
 
-- pytest, ruff
-- GitHub Actions
+- **pytest** con **AppTest** de Streamlit, y **ruff** para estilo y errores comunes.
+- **GitHub Actions**: integración continua y publicación en GitHub Pages.
+- **Make**: `make all` reproduce cada proyecto de punta a punta.

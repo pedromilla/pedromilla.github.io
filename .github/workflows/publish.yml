@@ -22,7 +22,8 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: 1.11.9
-      - uses: quarto-dev/quarto-actions/render@v2
+      - name: Render the Spanish site and the English mirror
+        run: python3 scripts/render_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

@@ -1,0 +1,75 @@
+---
+title: "Pedro Milla"
+subtitle: "Mechanical engineering + data science so that vehicles and machines stop less."
+description: "Data science portfolio for automotive, machinery and spare parts: four projects with a model against a baseline, a recommended decision and a public demo."
+---
+
+::: {.hero}
+<img src="../assets/img/pedro-milla.webp" alt="Portrait of Pedro Milla" class="portrait" width="176" height="176">
+
+::: {.hero-text}
+Engineer in Automotive Machinery and Vehicles (INACAP) with a Master's in Data
+Science (Universidad del Desarrollo) and 15 years between automotive after-sales and
+data. Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
+
+::: {.cta}
+[See the projects](projects/index.qmd){.btn .btn-primary}
+[Try the demos](demos.qmd){.btn .btn-outline-secondary}
+[CV as PDF](cv/pedro-milla-cv-en.pdf){.btn .btn-outline-secondary}
+:::
+:::
+:::
+
+## Four projects, one asset life cycle
+
+Operate → maintain → supply → serve, and the field signal goes back to engineering and quality.
+Each project starts from a pain expressed in cost, compares a model against an honest baseline and
+ends in a recommended decision with a public demo.
+
+::: {.project-grid}
+
+::: {.project-card}
+[Supply]{.tag}
+
+### [PartsPlanner](projects/partsplanner.qmd)
+
+Intermittent demand and spare-parts inventory.
+
+**Result:** Fill rate 88.8% vs 80.1% for the normal safety stock at 7.3% lower total cost, on real out-of-sample demand (2001-01 to 2002-03).
+:::
+
+::: {.project-card}
+[Serve]{.tag}
+
+### [FieldSignal](projects/fieldsignal.qmd)
+
+Early warning of field defects from public complaints.
+
+**Result:** Reviewing 25 combinations a month, 12.8% had a recall within 6 months vs 7.8% for the volume baseline (recalls 2022–2026)
+:::
+
+::: {.project-card}
+[Maintain]{.tag}
+
+### [FleetHealth](projects/fleethealth.qmd)
+
+Component failure risk in trucks.
+
+**Result:** Maintenance cost 34.3% below never inspecting on 5,045 unseen trucks (36,867 vs 56,100), on par with the best published result
+:::
+
+::: {.project-card}
+[Operate]{.tag}
+
+### [EnergyLens](projects/energylens.qmd)
+
+Trip fuel use net of route, weather and vehicle, and suitability for electrification.
+
+**Result:** Expected trip fuel use within 0.88 L/100 km on later trips, 38% below each car's own average (1.42), separating driving from route, weather and vehicle
+:::
+
+:::
+
+## Contact
+
+Shall we talk? My details are on the [contact](contact.qmd) page.
