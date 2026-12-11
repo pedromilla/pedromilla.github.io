@@ -16,6 +16,13 @@ website:
   title: "Pedro Milla"
   description: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
   site-url: "https://pedromilla.github.io"
+  image: assets/img/og-es.png
+  open-graph:
+    locale: es_CL
+    site-name: "Pedro Milla"
+    image-width: 1200
+    image-height: 630
+    image-alt: "Pedro Milla: ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
   navbar:
     title: "Pedro Milla"
     left:
@@ -38,6 +45,9 @@ website:
   page-footer:
     left: "© 2026 Pedro Milla · Código bajo licencia MIT"
     right: "Hecho con [Quarto](https://quarto.org)"
+
+# Social preview for every page (otherwise Quarto takes each page's first image).
+image: /assets/img/og-es.png
 
 format:
   html:

@@ -2,6 +2,7 @@
 title: "Pedro Milla"
 subtitle: "Mechanical engineering + data science so that vehicles and machines stop less."
 description: "Data science portfolio for automotive, machinery and spare parts: four projects with a model against a baseline, a recommended decision and a public demo."
+include-in-header: _jsonld-person-en.html
 ---
 
 ::: {.hero}

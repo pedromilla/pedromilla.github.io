@@ -8,6 +8,7 @@ project:
   output-dir: _site
   resources:
     - assets/fonts/
+    - assets/img/
 
 lang: en
 
@@ -15,6 +16,13 @@ website:
   title: "Pedro Milla"
   description: "Mechanical engineering + data science so that vehicles and machines stop less."
   site-url: "https://pedromilla.github.io/en"
+  image: assets/img/og-en.png
+  open-graph:
+    locale: en_US
+    site-name: "Pedro Milla"
+    image-width: 1200
+    image-height: 630
+    image-alt: "Pedro Milla: mechanical engineering + data science so that vehicles and machines stop less."
   navbar:
     title: "Pedro Milla"
     left:
@@ -37,6 +45,9 @@ website:
   page-footer:
     left: "© 2026 Pedro Milla · Code under the MIT license"
     right: "Made with [Quarto](https://quarto.org)"
+
+# Social preview for every page (otherwise Quarto takes each page's first image).
+image: /assets/img/og-en.png
 
 format:
   html:

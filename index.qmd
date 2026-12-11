@@ -2,6 +2,7 @@
 title: "Pedro Milla"
 subtitle: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
 description: "Portafolio de ciencia de datos aplicada a automotriz, maquinaria y repuestos: cuatro proyectos con modelo contra baseline, decisión recomendada y demo pública."
+include-in-header: _jsonld-person-es.html
 ---
 
 ::: {.hero}
