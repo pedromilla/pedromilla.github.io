@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "a11y": "node a11y.mjs",
-    "lighthouse": "node lighthouse.mjs"
+    "lighthouse": "node lighthouse.mjs",
+    "demos": "node demos.mjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",
