@@ -20,7 +20,7 @@ How much stock to hold for each spare part to meet the fill rate at the lowest c
 
 ```{=html}
 <figure class="demo-anim">
-<img src="../proyectos/img/partsplanner/demo-poster.webp" data-gif="../proyectos/img/partsplanner/demo.gif" alt="Animated demo: the app plots 2,674 car parts on the ADI–CV² demand-class chart, shows a forecast fan chart with the reorder point, moves the fill-rate slider along the cost frontier and plays a simulated stock path." width="960" height="600" loading="lazy" decoding="async">
+<img src="../proyectos/img/partsplanner/demo-poster.webp" data-gif="../proyectos/img/partsplanner/demo.gif" alt="Animated demo: the app plots the car parts on the ADI–CV² demand-class chart, shows a forecast fan chart with the recommended stock level, moves the fill-rate slider along the cost frontier and plays a simulated stock path." width="960" height="600" loading="lazy" decoding="async">
 <figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (19 s)" data-stop="Stop the animation">Play the animated demo (19 s)</button></figcaption>
 </figure>
 ```
@@ -40,7 +40,7 @@ Which make, model, year and component combinations to review this month, before 
 
 ```{=html}
 <figure class="demo-anim">
-<img src="../proyectos/img/fieldsignal/demo-poster.webp" data-gif="../proyectos/img/fieldsignal/demo.gif" alt="Animated demo: the app ranks this month's make-model-year-system combinations, shows a cell's monthly complaints against its expected band with alerts and the recall, the failure-mode map and the lead time of detected recalls." width="960" height="600" loading="lazy" decoding="async">
+<img src="../proyectos/img/fieldsignal/demo-poster.webp" data-gif="../proyectos/img/fieldsignal/demo.gif" alt="Animated demo: the app ranks this month's make-model-year-system combinations and shows their excess of complaints month by month, a cell's monthly complaints against its expected band with alerts and the recall, the failure-mode map and the lead time of detected recalls." width="960" height="600" loading="lazy" decoding="async">
 <figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (18 s)" data-stop="Stop the animation">Play the animated demo (18 s)</button></figcaption>
 </figure>
 ```

@@ -101,9 +101,8 @@ grupo.](img/fieldsignal/f2_mapa.png){fig-alt="Nube de puntos grises sobre fondo 
 combinación entró en las 25 prioritarias del mes y el rombo es el recall; la línea es el tiempo
 que tuvo el equipo para actuar.](img/fieldsignal/f3_anticipacion.png){fig-alt="Filas con un círculo verde y un rombo cobre unidos por una línea; las distancias van de un mes a más de un año."}
 
-![**Precisión.** De las combinaciones revisadas cada mes, cuántas tuvieron recall en los 6 meses
-siguientes, según la capacidad del equipo. La línea punteada es el
-azar.](img/fieldsignal/f4_precision.png){fig-alt="Barras agrupadas por capacidad de 10, 25 y 50 combinaciones al mes; la barra cobre de LightGBM es la más alta en las tres; la CUSUM es la más baja."}
+![**Precisión.** De las 25 combinaciones revisadas cada mes, cuántas tuvieron recall en los 6
+meses siguientes, por método. La línea punteada es el azar.](img/fieldsignal/f4_precision.png){fig-alt="Barras horizontales, una por método: la de LightGBM, en cobre, es la más larga; siguen la prioridad por severidad y los dos baselines; la de la CUSUM es la más corta. Una línea punteada cerca de cero marca el azar."}
 
 ## Resultados
 

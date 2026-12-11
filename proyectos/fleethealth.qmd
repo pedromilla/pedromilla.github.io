@@ -83,7 +83,7 @@ capacidad del taller, y explica el riesgo de cada camión. Las imágenes salen d
 en el repo, con el mismo código de la app.
 
 ![**Qué revisar.** Probabilidad de que el componente falle en cada ventana para los primeros
-camiones del ranking.](img/fleethealth/f2_riesgo.png){fig-alt="Mapa de calor con camiones en las filas y ventanas de falla en las columnas; las probabilidades más altas, en cobre, están en la ventana de las próximas 6 unidades."}
+camiones del ranking.](img/fleethealth/f2_riesgo.png){fig-alt="Mapa de calor con camiones en las filas y ventanas de falla en las columnas; las probabilidades más altas, en el tono más oscuro, están en la ventana de las próximas 6 unidades."}
 
 ![**Costo y capacidad.** Costo de la flota si el taller revisa los primeros k camiones: baja desde
 el costo de no revisar hasta el óptimo (estrella).](img/fleethealth/f3_costo.png){fig-alt="Curva de costo que baja desde unos 56 mil hasta unos 37 mil a medida que aumentan los camiones revisados, con una línea vertical en la capacidad de mil camiones."}
@@ -91,8 +91,8 @@ el costo de no revisar hasta el óptimo (estrella).](img/fleethealth/f3_costo.pn
 ![**Por qué este camión.** Aporte de cada característica al riesgo del primer camión frente al
 promedio de la flota.](img/fleethealth/f4_por_que.png){fig-alt="Gráfico de cascada horizontal con barras cobre que suben el riesgo y verdes que lo bajan, y un total de unas doce veces el riesgo promedio."}
 
-![**Vida del componente.** Proporción de camiones sin reparación según la edad, por tipo de
-camión, y la Weibull de la flota.](img/fleethealth/f1_supervivencia.png){fig-alt="Curvas de supervivencia escalonadas que caen con la edad, una por categoría de especificación, y una curva Weibull punteada."}
+![**Vida del componente.** Proporción de camiones sin reparación según la edad, por categoría de la
+especificación 7 (las tres con más camiones en color, el resto en gris), y la Weibull de la flota.](img/fleethealth/f1_supervivencia.png){fig-alt="Curvas de supervivencia escalonadas que caen con la edad: tres en color para las categorías más grandes, varias grises para el resto y una curva Weibull punteada en cobre."}
 
 ## Resultados
 

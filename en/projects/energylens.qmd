@@ -38,8 +38,7 @@ The [live app](https://energylens.streamlit.app/) shows fuel use by zone, explai
 driving adds consumption and recomputes electrification under other assumptions. The charts come
 from `make figures` in the repository, with the app's own code, and are in Spanish like the app.
 
-![**Where fuel goes.** Fuel use by Ann Arbor zone against the median: petrol green below, copper
-above.](../../proyectos/img/energylens/f1_mapa.png){fig-alt="Map of Ann Arbor covered in hexagons; high-consumption ones, in copper, cluster downtown and low-consumption ones, in petrol green, towards the edges."}
+![**Where fuel goes.** Fuel use by Ann Arbor zone, from cream (low) to dark plum (high).](../../proyectos/img/energylens/f1_mapa.png){fig-alt="Map of Ann Arbor covered in hexagons from cream to dark plum; the dark, high-consumption ones cluster downtown and the light, low-consumption ones lie towards the edges."}
 
 ![**Why this trip.** From the fleet's expected fuel use to one trip's, adding route, weather,
 driving and vehicle, against actual use.](../../proyectos/img/energylens/f2_cascada.png){fig-alt="Waterfall chart starting at 9.5 L/100 km, rising 4.2 for driving and 3.4 for the vehicle to 17.0 expected, next to 16.0 actual."}

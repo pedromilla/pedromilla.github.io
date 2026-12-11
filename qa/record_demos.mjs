@@ -1,9 +1,9 @@
 // Record the walkthrough of a local Streamlit demo as PNG frames plus a timeline, for make_gif.py.
 //   node record_demos.mjs <app> <url> <out-dir>     app: partsplanner | fieldsignal | fleethealth | energylens
 // Each scenario follows the «Using the demo» steps of the project's README and the alt text of its
-// GIF: scroll to a section, change a widget with the keyboard or by typing, and hold a frame. The
-// app must already be running (for example from .claude/launch.json). Streamlit's top bar is
-// hidden so the frames show only the app.
+// GIF: scroll to a section, open a tab, change a widget with the keyboard or by typing, and hold a
+// frame. The app must already be running (for example from .claude/launch.json). Streamlit's top
+// bar is hidden so the frames show only the app.
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import puppeteer from "puppeteer-core";
@@ -14,40 +14,41 @@ const VIEWPORT = { width: 1280, height: 800 };
 const SCENARIOS = {
   partsplanner: [
     { hold: 2500 },
-    { heading: "2. Clasificación de la demanda", hold: 3000 },
-    { heading: "3. Pronóstico", hold: 3000 },
-    { heading: "4. Política de inventario", hold: 1500 },
+    { heading: "Clasificación de la demanda", hold: 3000 },
+    { heading: "Pronóstico", hold: 3000 },
+    { heading: "Política de inventario", hold: 1500 },
     { slider: "Fill rate objetivo", key: "ArrowRight", times: 5, each: 900 },
-    { heading: "Stock simulado de", hold: 1200 },
+    { heading: "Stock simulado", hold: 1200 },
     { slider: "Simulación", key: "ArrowRight", times: 4, each: 900 },
   ],
   fieldsignal: [
     { hold: 2500 },
-    { heading: "1. Qué revisar este mes", hold: 3500 },
-    { heading: "2. Buscar un vehículo", hold: 800 },
+    { heading: "Qué revisar este mes", hold: 2500 },
+    { heading: "Qué revisar este mes", tab: "Mapa de calor", hold: 3500 },
+    { heading: "Buscar un vehículo", hold: 800 },
     { select: "Marca", option: "FORD" },
     { select: "Modelo", option: "F-150" },
     { select: "Año modelo", option: "2013" },
     { select: "Sistema", option: "POWER TRAIN" },
-    { heading: "2. Buscar un vehículo", hold: 4500 },
-    { heading: "3. Mapa de modos de falla", hold: 3000 },
-    { heading: "4. ¿Con cuánta anticipación?", hold: 3500 },
+    { heading: "Buscar un vehículo", hold: 4500 },
+    { heading: "Mapa de modos de falla", hold: 3000 },
+    { heading: "¿Con cuánta anticipación?", hold: 3500 },
   ],
   fleethealth: [
     { hold: 2500 },
-    { heading: "1. Qué camiones revisar", hold: 3500 },
-    { heading: "2. Costos y capacidad del taller", hold: 1500 },
+    { heading: "Qué camiones revisar", hold: 3500 },
+    { heading: "Costos y capacidad del taller", hold: 1500 },
     { slider: "Costo de una falla en ruta", key: "ArrowRight", times: 4, each: 800 },
     { slider: "Capacidad del taller", key: "ArrowLeft", times: 4, each: 800 },
-    { heading: "3. Por qué este camión", hold: 3000 },
-    { heading: "4. Vida del componente", hold: 3500 },
+    { heading: "Por qué este camión", hold: 3000 },
+    { heading: "Vida del componente", hold: 3500 },
   ],
   energylens: [
     { hold: 2500 },
-    { heading: "1. Dónde se gasta más", settle: 3000, hold: 3500 },
-    { heading: "2. Por qué este viaje", hold: 3500 },
-    { heading: "3. A quién capacitar", hold: 3000 },
-    { heading: "4. Qué autos electrificar", offset: 150, hold: 1500 },
+    { heading: "Dónde se gasta más", settle: 3000, hold: 3500 },
+    { heading: "Por qué este viaje", hold: 3500 },
+    { heading: "A quién capacitar", hold: 3000 },
+    { heading: "Qué autos electrificar", hold: 1500 },
     { slider: "Autonomía del eléctrico", key: "ArrowRight", times: 5, each: 800 },
     { slider: "Gasolina", key: "ArrowRight", times: 5, each: 800 },
   ],
@@ -135,6 +136,15 @@ async function record(app, url, outDir) {
       if (step.heading) {
         await toHeading(page, step.heading, step.offset ?? 0);
         await idle(page, step.settle ?? 600);
+      }
+      if (step.tab) {
+        const clicked = await page.evaluate((text) => {
+          const tab = [...document.querySelectorAll('[role="tab"]')].find((x) => x.textContent.trim() === text);
+          tab?.click();
+          return Boolean(tab);
+        }, step.tab);
+        if (!clicked) throw new Error(`tab not found: ${step.tab}`);
+        await idle(page, 1200);
       }
       if (step.select) {
         const el = await widget(page, step.select, ["stSelectbox"]);

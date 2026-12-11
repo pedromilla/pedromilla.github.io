@@ -51,8 +51,8 @@ found in the text, labelled with their most typical words.](../../proyectos/img/
 the month's top 25 and the diamond is the recall; the line is the time the team had to
 act.](../../proyectos/img/fieldsignal/f3_anticipacion.png){fig-alt="Rows with a green circle and a copper diamond joined by a line; the gaps range from one month to more than a year."}
 
-![**Precision.** Of the combinations reviewed each month, how many had a recall in the following 6
-months, by team capacity. The dotted line is chance.](../../proyectos/img/fieldsignal/f4_precision.png){fig-alt="Bars grouped by a capacity of 10, 25 and 50 combinations a month; LightGBM's copper bar is the highest in all three; CUSUM is the lowest."}
+![**Precision.** Of the 25 combinations reviewed each month, how many had a recall in the following
+6 months, by method. The dotted line is chance.](../../proyectos/img/fieldsignal/f4_precision.png){fig-alt="Horizontal bars, one per method: LightGBM's, in copper, is the longest; severity priority and the two baselines follow; CUSUM's is the shortest. A dotted line near zero marks chance."}
 
 ## Results
 

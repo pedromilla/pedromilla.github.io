@@ -61,8 +61,8 @@ La app ([demo en vivo](https://energylens.streamlit.app/)) muestra el consumo po
 los autos cuyo manejo suma consumo y recalcula la electrificación con otros supuestos. Las
 imágenes salen de `make figures` en el repo, con el mismo código de la app.
 
-![**Dónde se gasta más.** Consumo por zona de Ann Arbor frente a la mediana: verde petróleo
-por debajo, cobre por encima.](img/energylens/f1_mapa.png){fig-alt="Mapa de Ann Arbor cubierto de hexágonos; los de consumo alto, en cobre, abundan en el centro y los de consumo bajo, en verde petróleo, hacia los bordes."}
+![**Dónde se gasta más.** Consumo por zona de Ann Arbor, de crema (bajo) a ciruela oscuro
+(alto).](img/energylens/f1_mapa.png){fig-alt="Mapa de Ann Arbor cubierto de hexágonos de crema a ciruela oscuro; los oscuros, de consumo alto, abundan en el centro y los claros, de consumo bajo, hacia los bordes."}
 
 ![**Por qué este viaje.** Del consumo esperado de la flota al de un viaje, sumando ruta, clima,
 manejo y vehículo, frente al consumo real.](img/energylens/f2_cascada.png){fig-alt="Gráfico de cascada que parte en 9,5 L/100 km, sube 4,2 por el manejo y 3,4 por el vehículo hasta 17,0 esperados, junto a 16,0 reales."}
