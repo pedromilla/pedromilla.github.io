@@ -142,6 +142,102 @@ main a:hover {
   font-size: 0.8rem;
 }
 
+// Home: one result figure per project on the emphasis surface, right under the hero.
+.results-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--emphasis);
+  color: var(--on-emphasis);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin: 0 0 2rem;
+  p {
+    margin: 0;
+  }
+  a {
+    color: var(--on-emphasis);
+    font-weight: 600;
+  }
+  :focus-visible {
+    outline-color: var(--emphasis-accent);
+  }
+}
+.result {
+  padding: 0.75rem 1rem;
+}
+.result + .result {
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+.result-figure {
+  display: block;
+  color: var(--emphasis-accent);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.result-label {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0.3rem 0 0.4rem;
+}
+@media (max-width: 991.98px) {
+  .results-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .result:nth-child(3) {
+    border-left: 0;
+  }
+  .result:nth-child(n + 3) {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+}
+@media (max-width: 575.98px) {
+  .result {
+    padding: 0.6rem 0.7rem;
+  }
+  .result-figure {
+    font-size: 1.4rem;
+  }
+  .result-label {
+    font-size: 0.9rem;
+  }
+}
+
+// Home project cards: demo thumbnail on top, two per row, the demo button at the bottom.
+.home-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+}
+.card-thumb {
+  display: block;
+  margin: -1rem -1.25rem 0.9rem;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-bottom: 1px solid var(--surface-alt);
+  }
+}
+// The thumbnails are light app captures: a little dimmer on the dark theme.
+.quarto-dark .card-thumb img {
+  filter: brightness(0.85);
+}
+.card-actions {
+  margin-top: auto;
+  p {
+    margin: 0;
+  }
+}
+
 // Hero (home, about): portrait next to the text, stacked on narrow screens.
 .hero {
   display: flex;

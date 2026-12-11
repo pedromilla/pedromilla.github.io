@@ -21,52 +21,112 @@ data. Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer 
 :::
 :::
 
+::: {.results-strip role="region" aria-label="Results in figures, one per project"}
+
+::: {.result}
+[{{< var resultados.p03.cifra >}}]{.result-figure}
+[{{< var resultados.p03.texto >}}]{.result-label}
+[PartsPlanner](projects/partsplanner.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p01.cifra >}}]{.result-figure}
+[{{< var resultados.p01.texto >}}]{.result-label}
+[FieldSignal](projects/fieldsignal.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p02.cifra >}}]{.result-figure}
+[{{< var resultados.p02.texto >}}]{.result-label}
+[FleetHealth](projects/fleethealth.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p08.cifra >}}]{.result-figure}
+[{{< var resultados.p08.texto >}}]{.result-label}
+[EnergyLens](projects/energylens.qmd){.result-link}
+:::
+
+:::
+
 ## Four projects, one asset life cycle
 
 Operate → maintain → supply → serve, and the field signal goes back to engineering and quality.
 Each project starts from a pain expressed in cost, compares a model against an honest baseline and
 ends in a recommended decision with a public demo.
 
-::: {.project-grid}
+::: {.project-grid .home-grid}
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="projects/partsplanner.html" tabindex="-1" aria-hidden="true"><img src="../proyectos/img/partsplanner/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Supply]{.tag}
 
 ### [PartsPlanner](projects/partsplanner.qmd)
 
 Intermittent demand and spare-parts inventory.
 
-**Result:** Fill rate 88.8% vs 80.1% for the normal safety stock at 7.3% lower total cost, on real out-of-sample demand (2001-01 to 2002-03).
+**Result:** {{< var resultados.p03.frase >}}
+
+::: {.card-actions}
+[Try the demo](https://partsplanner.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="projects/fieldsignal.html" tabindex="-1" aria-hidden="true"><img src="../proyectos/img/fieldsignal/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Serve]{.tag}
 
 ### [FieldSignal](projects/fieldsignal.qmd)
 
 Early warning of field defects from public complaints.
 
-**Result:** Reviewing 25 combinations a month, 12.8% had a recall within 6 months vs 7.8% for the volume baseline (recalls 2022–2026)
+**Result:** {{< var resultados.p01.frase >}}
+
+::: {.card-actions}
+[Try the demo](https://fieldsignal.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="projects/fleethealth.html" tabindex="-1" aria-hidden="true"><img src="../proyectos/img/fleethealth/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Maintain]{.tag}
 
 ### [FleetHealth](projects/fleethealth.qmd)
 
 Component failure risk in trucks.
 
-**Result:** Maintenance cost 34.3% below never inspecting on 5,045 unseen trucks (36,867 vs 56,100), on par with the best published result
+**Result:** {{< var resultados.p02.frase >}}
+
+::: {.card-actions}
+[Try the demo](https://fleethealth.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="projects/energylens.html" tabindex="-1" aria-hidden="true"><img src="../proyectos/img/energylens/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Operate]{.tag}
 
 ### [EnergyLens](projects/energylens.qmd)
 
 Trip fuel use net of route, weather and vehicle, and suitability for electrification.
 
-**Result:** Expected trip fuel use within 0.88 L/100 km on later trips, 38% below each car's own average (1.42), separating driving from route, weather and vehicle
+**Result:** {{< var resultados.p08.frase >}}
+
+::: {.card-actions}
+[Try the demo](https://energylens.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 :::

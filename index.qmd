@@ -21,52 +21,112 @@ datos. Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engine
 :::
 :::
 
+::: {.results-strip role="region" aria-label="Resultados en cifras, uno por proyecto"}
+
+::: {.result}
+[{{< var resultados.p03.cifra >}}]{.result-figure}
+[{{< var resultados.p03.texto >}}]{.result-label}
+[PartsPlanner](proyectos/partsplanner.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p01.cifra >}}]{.result-figure}
+[{{< var resultados.p01.texto >}}]{.result-label}
+[FieldSignal](proyectos/fieldsignal.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p02.cifra >}}]{.result-figure}
+[{{< var resultados.p02.texto >}}]{.result-label}
+[FleetHealth](proyectos/fleethealth.qmd){.result-link}
+:::
+
+::: {.result}
+[{{< var resultados.p08.cifra >}}]{.result-figure}
+[{{< var resultados.p08.texto >}}]{.result-label}
+[EnergyLens](proyectos/energylens.qmd){.result-link}
+:::
+
+:::
+
 ## Cuatro proyectos, un ciclo de vida del activo
 
 Operar → mantener → abastecer → servir, y la señal de campo vuelve a ingeniería y calidad. Cada
 proyecto parte de un dolor expresado en costo, compara un modelo contra un baseline honesto y
 termina en una decisión recomendada con demo pública.
 
-::: {.project-grid}
+::: {.project-grid .home-grid}
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="proyectos/partsplanner.html" tabindex="-1" aria-hidden="true"><img src="proyectos/img/partsplanner/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Abastecer]{.tag}
 
 ### [PartsPlanner](proyectos/partsplanner.qmd)
 
 Demanda intermitente e inventario de repuestos.
 
-**Resultado:** Fill rate 88,8 % frente a 80,1 % del stock de seguridad normal, con un costo total 7,3 % menor, en demanda real fuera de muestra (2001-01 a 2002-03).
+**Resultado:** {{< var resultados.p03.frase >}}
+
+::: {.card-actions}
+[Probar la demo](https://partsplanner.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="proyectos/fieldsignal.html" tabindex="-1" aria-hidden="true"><img src="proyectos/img/fieldsignal/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Servir]{.tag}
 
 ### [FieldSignal](proyectos/fieldsignal.qmd)
 
 Señal temprana de defectos en campo a partir de quejas públicas.
 
-**Resultado:** Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026)
+**Resultado:** {{< var resultados.p01.frase >}}
+
+::: {.card-actions}
+[Probar la demo](https://fieldsignal.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="proyectos/fleethealth.html" tabindex="-1" aria-hidden="true"><img src="proyectos/img/fleethealth/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Mantener]{.tag}
 
 ### [FleetHealth](proyectos/fleethealth.qmd)
 
 Riesgo de falla de componente en camiones.
 
-**Resultado:** Costo de mantenimiento 34,3 % menor que no revisar en 5.045 camiones nunca vistos (36.867 frente a 56.100), al nivel del mejor resultado publicado
+**Resultado:** {{< var resultados.p02.frase >}}
+
+::: {.card-actions}
+[Probar la demo](https://fleethealth.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 ::: {.project-card}
+```{=html}
+<a class="card-thumb" href="proyectos/energylens.html" tabindex="-1" aria-hidden="true"><img src="proyectos/img/energylens/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
+```
+
 [Operar]{.tag}
 
 ### [EnergyLens](proyectos/energylens.qmd)
 
 Consumo por viaje sin el efecto de ruta, clima y vehículo, e idoneidad para electrificar.
 
-**Resultado:** Consumo esperado por viaje con un error de 0,88 L/100 km en viajes posteriores, 38 % menos que el promedio de cada auto (1,42), separando manejo de ruta, clima y vehículo
+**Resultado:** {{< var resultados.p08.frase >}}
+
+::: {.card-actions}
+[Probar la demo](https://energylens.streamlit.app/){.btn .btn-primary}
+:::
 :::
 
 :::

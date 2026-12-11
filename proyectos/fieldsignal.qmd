@@ -67,7 +67,7 @@ reglas y solo se muestran extractos de 200 caracteres como máximo.
 ## Enfoque
 
 ```{mermaid}
-flowchart LR
+flowchart TB
   accTitle: Flujo de FieldSignal
   accDescr: Las quejas y recalls de NHTSA pasan por alcance, tipos y redacción de PII. De ahí salen los modos de falla y un panel mensual; el panel alimenta las quejas esperadas con alertas CUSUM y un LightGBM de probabilidad de recall en 6 meses, que ordena la prioridad de cada mes y se evalúa con un backtest contra recalls y baselines.
   A[Quejas y recalls<br/>de NHTSA] --> B[Alcance, tipos,<br/>redacción de PII]

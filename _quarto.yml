@@ -60,6 +60,8 @@ format:
     respect-user-color-scheme: true
     smooth-scroll: false
     toc: false
+    grid:
+      body-width: 880px
 
 execute:
   freeze: auto

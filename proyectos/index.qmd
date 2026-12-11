@@ -1,4 +1,7 @@
 ---
+format:
+  html:
+    toc: false
 title: "Proyectos"
 description: "Cuatro proyectos aplicados a automotriz, maquinaria y repuestos."
 ---

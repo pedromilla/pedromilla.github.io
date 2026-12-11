@@ -1,4 +1,7 @@
 ---
+format:
+  html:
+    toc: false
 title: "Projects"
 description: "Four applied projects for automotive, machinery and spare parts."
 ---

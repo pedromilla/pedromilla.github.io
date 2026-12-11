@@ -1,0 +1,7 @@
+# Project pages: an index in the right margin, which was empty on desktop.
+format:
+  html:
+    toc: true
+    toc-location: right
+    toc-depth: 2
+    toc-title: "On this page"
