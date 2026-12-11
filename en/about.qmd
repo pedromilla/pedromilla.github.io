@@ -31,8 +31,4 @@ demo. The details are in [projects](projects/index.qmd) and in the [CV](cv/index
 
 ## What I'm looking for
 
-Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
-
-## What I'm working on now
-
-**Current project:** AI Engineer.
+I'm looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
