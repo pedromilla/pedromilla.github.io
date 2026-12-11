@@ -11,7 +11,7 @@ include-in-header: _jsonld-person-en.html
 ::: {.hero-text}
 Engineer in Automotive Machinery and Vehicles (INACAP) with a Master's in Data
 Science (Universidad del Desarrollo) and 15 years between automotive after-sales and
-data. Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles in Santiago, Chile.
+data. Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer roles.
 
 ::: {.cta}
 [See the projects](projects/index.qmd){.btn .btn-primary}

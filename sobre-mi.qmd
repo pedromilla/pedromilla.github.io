@@ -31,4 +31,4 @@ demo pública. Los detalles están en [proyectos](proyectos/index.qmd) y en el [
 
 ## Qué busco
 
-Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer en Santiago, Chile.
+Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer.

@@ -11,7 +11,7 @@ include-in-header: _jsonld-person-es.html
 ::: {.hero-text}
 Ingeniero en Maquinaria y Vehículos Automotrices (INACAP) y Magíster en Data
 Science (Universidad del Desarrollo), con 15 años entre la postventa automotriz y los
-datos. Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer en Santiago, Chile.
+datos. Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engineer.
 
 ::: {.cta}
 [Ver proyectos](proyectos/index.qmd){.btn .btn-primary}
