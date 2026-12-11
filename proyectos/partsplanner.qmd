@@ -49,6 +49,8 @@ métodos); los resultados de abajo usan solo la demanda real.
 
 ```{mermaid}
 flowchart LR
+    accTitle: Flujo de PartsPlanner
+    accDescr: La demanda de Car Parts se clasifica por Syntetos-Boylan y ABC. De ahí salen el backtest de pronóstico y, junto al maestro sintético, la política por pieza con Monte Carlo, probada fuera de muestra con demanda real. Ambos alimentan la app.
     A["Demanda Car Parts<br/>SHA256 verificado"] --> C["Clases de demanda<br/>Syntetos-Boylan x ABC"]
     C --> F["Backtest de pronóstico<br/>origen móvil"]
     M["Maestro sintético<br/>costo, criticidad, lead time"] --> P

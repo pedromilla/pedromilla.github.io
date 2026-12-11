@@ -8,6 +8,8 @@ Usage (from portfolio-site/):
 3. Copy en/_site to _site/en.
 4. SEO across both languages: canonical and hreflang links in every page (PAIRS), one sitemap
    with language alternates and one robots.txt at the root.
+5. Performance without changing content: figure images load lazily (they sit below the fold)
+   and the diagram scripts (mermaid, 2.7 MB) are deferred; Quarto draws diagrams on `load`.
 Only the standard library; Quarto must be on the PATH.
 """
 
@@ -34,6 +36,10 @@ PAIRS = {
     "sobre-mi.html": "en/about.html",
     "contacto.html": "en/contact.html",
 }
+
+
+LAZY_FIGURE = re.compile(r'<img (?![^>]*\bloading=)([^>]*class="[^"]*figure-img)')
+DEFER_DIAGRAM = re.compile(r'<script src="([^"]*/quarto-diagram/mermaid(?:\.min|-init)\.js)">')
 
 
 def site_url(config: Path = SITE / "_quarto.yml") -> str:
@@ -94,6 +100,8 @@ def add_seo(out: Path, base: str) -> int:
             if 'rel="canonical"' in html or html.count("</head>") != 1:
                 raise SystemExit(f"{own}: unexpected <head> (canonical already present?)")
             html = html.replace("</head>", head_links(base, es, en, own) + "</head>")
+            html = LAZY_FIGURE.sub(r'<img loading="lazy" decoding="async" \1', html)
+            html = DEFER_DIAGRAM.sub(r'<script defer src="\1">', html)
             path.write_text(html, encoding="utf-8", newline="\n")
     for stale in (out / "en" / "sitemap.xml", out / "en" / "robots.txt"):
         stale.unlink(missing_ok=True)

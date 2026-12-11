@@ -123,8 +123,15 @@ main a:hover {
   border-radius: 0 0 0.5rem 0.5rem;
   padding: 1rem 1.25rem;
 }
+.project-card h2,
 .project-card h3 {
   margin-top: 0.25rem;
+}
+// Cards on pages without a section heading use h2 (heading order); same look as h3.
+.project-card h2 {
+  font-size: 1.35rem;
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 .tag {
   display: inline-block;
@@ -180,6 +187,28 @@ main a:hover {
 .cv-entry h3 {
   font-size: 1.1rem;
   margin: 1.1rem 0 0.15rem;
+}
+
+// Palette colors where Bootstrap/Quarto derive their own (axe color-contrast, AA).
+figcaption,
+.figure-caption {
+  color: var(--text-muted);
+}
+main p code:not(.sourceCode),
+main li code:not(.sourceCode),
+main td code:not(.sourceCode) {
+  color: var(--secondary);
+  background-color: var(--surface-alt);
+}
+// Quarto fades h3-h6 (opacity 0.9), which lowers the contrast of links inside them.
+main h3,
+main h4,
+main h5,
+main h6 {
+  opacity: 1;
+}
+.cv-entry h3 a {
+  color: var(--accent);
 }
 
 // Wide content scrolls inside its own region instead of the page.

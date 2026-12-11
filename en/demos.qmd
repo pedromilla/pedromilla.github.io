@@ -13,7 +13,7 @@ seconds, or use the backup. The apps are in Spanish.
 ::: {.project-card}
 [Supply]{.tag}
 
-### PartsPlanner
+## PartsPlanner
 
 How much stock to hold for each spare part to meet the fill rate at the lowest cost?
 
@@ -26,7 +26,7 @@ How much stock to hold for each spare part to meet the fill rate at the lowest c
 ::: {.project-card}
 [Serve]{.tag}
 
-### FieldSignal
+## FieldSignal
 
 Which make, model, year and component combinations to review this month, before a recall?
 
@@ -39,7 +39,7 @@ Which make, model, year and component combinations to review this month, before 
 ::: {.project-card}
 [Maintain]{.tag}
 
-### FleetHealth
+## FleetHealth
 
 Which trucks to inspect before a component fails, given the cost of each mistake?
 
@@ -52,7 +52,7 @@ Which trucks to inspect before a component fails, given the cost of each mistake
 ::: {.project-card}
 [Operate]{.tag}
 
-### EnergyLens
+## EnergyLens
 
 Whom to coach on efficient driving, and which cars would be worth electrifying?
 

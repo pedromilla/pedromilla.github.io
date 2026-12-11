@@ -26,6 +26,11 @@ jobs:
         run: python3 scripts/render_site.py
       - name: Check SEO tags, links and placeholders
         run: python3 scripts/check_site.py
+      - name: Check accessibility (axe, keyboard, focus, reduced motion)
+        working-directory: qa
+        run: |
+          npm ci --no-fund --no-audit
+          node a11y.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

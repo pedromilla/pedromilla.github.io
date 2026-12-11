@@ -11,7 +11,7 @@ baseline → decisión recomendada → demo pública.
 ::: {.project-card}
 [Abastecer]{.tag}
 
-### [PartsPlanner](partsplanner.qmd)
+## [PartsPlanner](partsplanner.qmd)
 
 Demanda intermitente e inventario de repuestos. **Usuario:** planificador de repuestos o gerente
 de postventa.
@@ -20,7 +20,7 @@ de postventa.
 ::: {.project-card}
 [Servir]{.tag}
 
-### [FieldSignal](fieldsignal.qmd)
+## [FieldSignal](fieldsignal.qmd)
 
 Señal temprana de defectos en campo. **Usuario:** ingeniero de calidad en campo o de garantías.
 :::
@@ -28,7 +28,7 @@ Señal temprana de defectos en campo. **Usuario:** ingeniero de calidad en campo
 ::: {.project-card}
 [Mantener]{.tag}
 
-### [FleetHealth](fleethealth.qmd)
+## [FleetHealth](fleethealth.qmd)
 
 Riesgo de falla de componente en camiones. **Usuario:** jefe de mantenimiento de flota.
 :::
@@ -36,7 +36,7 @@ Riesgo de falla de componente en camiones. **Usuario:** jefe de mantenimiento de
 ::: {.project-card}
 [Operar]{.tag}
 
-### [EnergyLens](energylens.qmd)
+## [EnergyLens](energylens.qmd)
 
 Consumo por viaje sin el efecto de ruta, clima y vehículo, e idoneidad para electrificar (autos particulares de Ann Arbor). **Usuario:** gerente de flota.
 :::

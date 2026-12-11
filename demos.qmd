@@ -13,7 +13,7 @@ espera unos segundos, o usa el respaldo.
 ::: {.project-card}
 [Abastecer]{.tag}
 
-### PartsPlanner
+## PartsPlanner
 
 ¿Cuánto stock tener de cada repuesto para cumplir el fill rate al menor costo?
 
@@ -26,7 +26,7 @@ espera unos segundos, o usa el respaldo.
 ::: {.project-card}
 [Servir]{.tag}
 
-### FieldSignal
+## FieldSignal
 
 ¿Qué combinaciones de marca, modelo, año y componente revisar este mes antes de un recall?
 
@@ -39,7 +39,7 @@ espera unos segundos, o usa el respaldo.
 ::: {.project-card}
 [Mantener]{.tag}
 
-### FleetHealth
+## FleetHealth
 
 ¿Qué camiones revisar antes de que falle un componente, según el costo de cada error?
 
@@ -52,7 +52,7 @@ espera unos segundos, o usa el respaldo.
 ::: {.project-card}
 [Operar]{.tag}
 
-### EnergyLens
+## EnergyLens
 
 ¿A quién capacitar en manejo eficiente y qué autos convendría electrificar?
 

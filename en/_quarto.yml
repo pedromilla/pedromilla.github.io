@@ -17,6 +17,7 @@ website:
   description: "Mechanical engineering + data science so that vehicles and machines stop less."
   site-url: "https://pedromilla.github.io/en"
   image: assets/img/og-en.png
+  favicon: assets/img/favicon.svg
   open-graph:
     locale: en_US
     site-name: "Pedro Milla"

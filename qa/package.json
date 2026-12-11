@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-site-qa",
+  "private": true,
+  "description": "Accessibility QA of the built site (_site): axe-core on every page, Lighthouse, keyboard and focus.",
+  "type": "module",
+  "scripts": {
+    "a11y": "node a11y.mjs",
+    "lighthouse": "node lighthouse.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "lighthouse": "13.8.0",
+    "puppeteer-core": "26.1.0"
+  }
+}

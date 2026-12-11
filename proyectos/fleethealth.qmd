@@ -65,6 +65,8 @@ La tabla de costos es la del desafío IDA 2024, definida por expertos de Scania.
 
 ```{mermaid}
 flowchart LR
+  accTitle: Flujo de FleetHealth
+  accDescr: Lecturas, especificaciones y reparaciones se convierten en variables al punto de corte. Modelos de supervivencia y de gradient boosting se validan con GroupKFold por camión y calibración; el resultado elige la acción de menor costo esperado según la capacidad del taller, y la prueba se evalúa una sola vez.
   A[Lecturas, especificaciones<br/>y reparaciones] --> B[Variables al punto de corte<br/>solo lecturas pasadas]
   B --> C[Supervivencia: Kaplan-Meier,<br/>Weibull, Cox]
   B --> D[LightGBM, XGBoost AFT,<br/>Random Survival Forest]

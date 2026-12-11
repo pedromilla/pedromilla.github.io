@@ -12,7 +12,7 @@ repository has a full write-up in English.
 ::: {.project-card}
 [Supply]{.tag}
 
-### [PartsPlanner](partsplanner.qmd)
+## [PartsPlanner](partsplanner.qmd)
 
 Intermittent demand and spare-parts inventory. **User:** spare-parts planner or after-sales
 manager.
@@ -21,7 +21,7 @@ manager.
 ::: {.project-card}
 [Serve]{.tag}
 
-### [FieldSignal](fieldsignal.qmd)
+## [FieldSignal](fieldsignal.qmd)
 
 Early warning of field defects. **User:** field quality or warranty engineer.
 :::
@@ -29,7 +29,7 @@ Early warning of field defects. **User:** field quality or warranty engineer.
 ::: {.project-card}
 [Maintain]{.tag}
 
-### [FleetHealth](fleethealth.qmd)
+## [FleetHealth](fleethealth.qmd)
 
 Component failure risk in trucks. **User:** fleet maintenance manager.
 :::
@@ -37,7 +37,7 @@ Component failure risk in trucks. **User:** fleet maintenance manager.
 ::: {.project-card}
 [Operate]{.tag}
 
-### [EnergyLens](energylens.qmd)
+## [EnergyLens](energylens.qmd)
 
 Trip fuel use net of route, weather and vehicle, and suitability for electrification (personal
 cars in Ann Arbor). **User:** fleet manager.

@@ -6,3 +6,5 @@
 **/*.quarto_ipynb
 .DS_Store
 Thumbs.db
+/qa/node_modules/
+/qa/reports/

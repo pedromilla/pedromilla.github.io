@@ -17,6 +17,7 @@ website:
   description: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
   site-url: "https://pedromilla.github.io"
   image: assets/img/og-es.png
+  favicon: assets/img/favicon.svg
   open-graph:
     locale: es_CL
     site-name: "Pedro Milla"

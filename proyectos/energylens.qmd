@@ -44,6 +44,8 @@ reemplazo eléctrico citan a la EPA, la EIA y el BLS de EE. UU.
 
 ```{mermaid}
 flowchart LR
+  accTitle: Flujo de EnergyLens
+  accDescr: Las muestras VED por viaje pasan por la física del viaje y por el filtro de privacidad. La física alimenta un LightGBM cuantílico explicado con SHAP, que indica a quién capacitar, y el cálculo de días cubiertos por la autonomía, ahorro y CO2, que indica qué autos electrificar.
   A[Muestras VED<br/>por viaje] --> B[Física por viaje: combustible,<br/>energía cinética, ralentí, paradas]
   A --> C[Privacidad: recorte de 300 m,<br/>celdas H3 con 5+ viajes y 3+ autos]
   B --> D[LightGBM cuantílico<br/>vs promedio del auto y lineal]
