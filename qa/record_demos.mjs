@@ -39,7 +39,7 @@ const SCENARIOS = {
     { heading: "Qué camiones revisar", hold: 3500 },
     { heading: "Costos y capacidad del taller", hold: 1500 },
     { slider: "Costo de una falla en ruta", key: "ArrowRight", times: 4, each: 800 },
-    { slider: "Capacidad del taller", key: "ArrowLeft", times: 4, each: 800 },
+    { slider: "Capacidad del taller", key: "ArrowLeft", times: 2, each: 1200 },
     { heading: "Por qué este camión", hold: 3000 },
     { heading: "Vida del componente", hold: 3500 },
   ],

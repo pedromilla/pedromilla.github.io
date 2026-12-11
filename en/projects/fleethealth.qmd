@@ -22,13 +22,13 @@ is or what each variable measures. The results describe patterns, not physical c
 <!-- results:tldr:start -->
 - **Pain:** a failure of the component on the road costs 200 to 500 units of Scania's challenge, against 7 to 10 for an unnecessary check; inspecting by age does not help (fleet Weibull: 57,836, more than never inspecting: 56,100).
 - **Model:** a landmark Cox model on sensor features up to the cut point, chosen on validation and tested once on 5,045 unseen vehicles: cost **36,867** (34.3% below never inspecting; logistic baseline 44,453). The best published result on the same test set is 36,724. The component wears out (Weibull beta = 2.40).
-- **Decision:** inspect when the expected cost of not inspecting exceeds the cost of the check: 2,498 vehicles, 111 of 142 failures caught; with a smaller workshop, follow the same ranking up to its capacity.
+- **Decision:** inspect when the expected cost of not inspecting exceeds the cost of the check: 49.5% of the fleet (2,498 of 5,045 vehicles), 111 of 142 failures caught; if the workshop cannot cope, inspect the riskiest up to its capacity (in the app, as a share of the fleet and checks a day).
 <!-- results:tldr:end -->
 
 ## User and decision
 
-A fleet maintenance manager decides in every round which trucks to inspect, with a workshop of
-limited capacity. An unnecessary inspection costs little; a breakdown on the road costs far more.
+A fleet maintenance manager decides, as each truck comes in for service, whether to also check
+the component, with a workshop of limited capacity. An unnecessary inspection costs little; a breakdown on the road costs far more.
 The project ranks the trucks by the expected saving of inspecting them and recomputes the decision
 with each workshop's costs and capacity.
 
@@ -41,8 +41,10 @@ own code, and are in Spanish like the app.
 ![**What to inspect.** Probability that the component fails in each window for the top trucks of
 the ranking.](../../proyectos/img/fleethealth/f2_riesgo.png){fig-alt="Heat map with trucks in rows and failure windows in columns; the highest probabilities, in the darkest shade, are in the next-6-units window."}
 
-![**Cost and capacity.** Fleet cost if the workshop inspects the first k trucks: it falls from the
-cost of never inspecting to the optimum (star).](../../proyectos/img/fleethealth/f3_costo.png){fig-alt="Cost curve falling from about 56 thousand to about 37 thousand as more trucks are inspected, with a vertical line at the capacity of one thousand trucks."}
+![**Cost and capacity.** Fleet cost by the share of the fleet the workshop inspects, riskiest
+first: it falls from the cost of never inspecting to the optimum (star). The vertical line is a
+workshop that can inspect 20% of the fleet; the app turns it into checks a
+day.](../../proyectos/img/fleethealth/f3_costo.png){fig-alt="Cost curve falling from about 56 thousand to about 37 thousand as the share of the fleet inspected grows, with a vertical line at a capacity of 20%."}
 
 ![**Why this truck.** Contribution of each feature to the first truck's risk against the fleet
 average.](../../proyectos/img/fleethealth/f4_por_que.png){fig-alt="Horizontal waterfall chart with copper bars that raise the risk and green ones that lower it, and a total of about twelve times the average risk."}

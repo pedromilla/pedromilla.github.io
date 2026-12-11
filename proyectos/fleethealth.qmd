@@ -22,7 +22,7 @@ truck-component-failure-risk, desde data/app/metrics.json. No editar a mano. -->
 <!-- results:tldr:start -->
 - **Dolor:** una falla del componente en ruta cuesta entre 200 y 500 unidades del desafío de Scania, contra 7 a 10 de una revisión innecesaria; revisar por edad no ayuda (Weibull de la flota: 57.836, más que no revisar: 56.100).
 - **Modelo:** Cox de riesgos proporcionales sobre variables de sensores hasta el punto de corte, elegido en validación y probado una vez en 5.045 camiones nunca vistos: costo **36.867** (34,3 % menos que no revisar; baseline logística 44.453). El mejor resultado publicado en el mismo conjunto es 36.724. El componente se desgasta (Weibull β = 2,40).
-- **Decisión:** revisar cuando el costo esperado de no hacerlo supera al de la revisión: 2.498 camiones, 111 de 142 fallas detectadas; con un taller más chico, seguir el mismo ranking hasta la capacidad.
+- **Decisión:** revisar cuando el costo esperado de no hacerlo supera al de la revisión: el 49,5 % de la flota (2.498 de 5.045 camiones), 111 de 142 fallas detectadas; si el taller no da abasto, revisar a los de mayor riesgo hasta su capacidad (en la app, como % de la flota y revisiones al día).
 <!-- results:tldr:end -->
 
 ## En palabras simples
@@ -50,8 +50,8 @@ revisar. El mejor resultado publicado en el mismo conjunto, con la misma tabla d
 
 ## Usuario y decisión
 
-Un jefe de mantenimiento de flota decide en cada ronda qué camiones revisar, con un taller de
-capacidad limitada. Una revisión innecesaria cuesta poco; una falla en ruta, entre 20 y 70 veces
+Un jefe de mantenimiento de flota decide, cuando cada camión pasa por mantención, si revisarle
+además el componente, con un taller de capacidad limitada. Una revisión innecesaria cuesta poco; una falla en ruta, entre 20 y 70 veces
 más. El proyecto ordena los camiones por el ahorro esperado de revisarlos y recalcula la
 decisión con los costos y la capacidad de cada taller.
 
@@ -85,8 +85,10 @@ en el repo, con el mismo código de la app.
 ![**Qué revisar.** Probabilidad de que el componente falle en cada ventana para los primeros
 camiones del ranking.](img/fleethealth/f2_riesgo.png){fig-alt="Mapa de calor con camiones en las filas y ventanas de falla en las columnas; las probabilidades más altas, en el tono más oscuro, están en la ventana de las próximas 6 unidades."}
 
-![**Costo y capacidad.** Costo de la flota si el taller revisa los primeros k camiones: baja desde
-el costo de no revisar hasta el óptimo (estrella).](img/fleethealth/f3_costo.png){fig-alt="Curva de costo que baja desde unos 56 mil hasta unos 37 mil a medida que aumentan los camiones revisados, con una línea vertical en la capacidad de mil camiones."}
+![**Costo y capacidad.** Costo de la flota según qué parte de ella revisa el taller, de mayor a
+menor riesgo: baja desde el costo de no revisar hasta el óptimo (estrella). La línea vertical es
+un taller que puede revisar el 20 % de la flota; la app lo convierte en revisiones al
+día.](img/fleethealth/f3_costo.png){fig-alt="Curva de costo que baja desde unos 56 mil hasta unos 37 mil a medida que aumenta el porcentaje de la flota revisada, con una línea vertical en una capacidad del 20 %."}
 
 ![**Por qué este camión.** Aporte de cada característica al riesgo del primer camión frente al
 promedio de la flota.](img/fleethealth/f4_por_que.png){fig-alt="Gráfico de cascada horizontal con barras cobre que suben el riesgo y verdes que lo bajan, y un total de unas doce veces el riesgo promedio."}
