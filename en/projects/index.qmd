@@ -22,7 +22,7 @@ manager.
 :::
 
 ::: {.project-card}
-[Serve]{.tag}
+[Detect]{.tag}
 
 ## [FieldSignal](fieldsignal.qmd)
 

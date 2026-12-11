@@ -51,7 +51,8 @@ data. Looking for Data Analyst, Data & Operations Analyst or Analytics Engineer 
 
 ## Four projects, one asset life cycle
 
-Operate → maintain → supply → serve, and the field signal goes back to engineering and quality.
+Operate → maintain → supply → detect: the complaints that dealers and authorized workshops
+receive can reveal a repeated failure before the brand issues a recall.
 Each project starts from a pain expressed in cost, compares a model against an honest baseline and
 ends in a recommended decision with a public demo.
 
@@ -80,7 +81,7 @@ Intermittent demand and spare-parts inventory.
 <a class="card-thumb" href="projects/fieldsignal.html" tabindex="-1" aria-hidden="true"><img src="../proyectos/img/fieldsignal/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
 ```
 
-[Serve]{.tag}
+[Detect]{.tag}
 
 ### [FieldSignal](projects/fieldsignal.qmd)
 

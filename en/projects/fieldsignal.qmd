@@ -4,7 +4,7 @@ subtitle: "Early warning of field defects"
 description: "Early alerts and prioritization of make-model-year-system combinations from public NHTSA complaints, tested against real recalls."
 ---
 
-[Serve]{.tag}
+[Detect]{.tag}
 
 **Key result:** Reviewing 25 combinations a month, 12.8% had a recall within 6 months vs 7.8% for the volume baseline (recalls 2022–2026)
 

@@ -4,7 +4,7 @@ subtitle: "Señal temprana de defectos en campo"
 description: "Alertas tempranas y priorización de combinaciones marca-modelo-año-sistema a partir de quejas públicas de NHTSA, probadas contra recalls reales."
 ---
 
-[Servir]{.tag}
+[Detectar]{.tag}
 
 **Resultado clave:** Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026)
 

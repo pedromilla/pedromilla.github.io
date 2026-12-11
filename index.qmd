@@ -51,7 +51,8 @@ datos. Busco roles de Data Analyst, Data & Operations Analyst o Analytics Engine
 
 ## Cuatro proyectos, un ciclo de vida del activo
 
-Operar → mantener → abastecer → servir, y la señal de campo vuelve a ingeniería y calidad. Cada
+Operar → mantener → abastecer → detectar: los reclamos que reciben concesionarios y talleres
+autorizados pueden mostrar una falla repetida antes de que la marca llame a revisión. Cada
 proyecto parte de un dolor expresado en costo, compara un modelo contra un baseline honesto y
 termina en una decisión recomendada con demo pública.
 
@@ -80,7 +81,7 @@ Demanda intermitente e inventario de repuestos.
 <a class="card-thumb" href="proyectos/fieldsignal.html" tabindex="-1" aria-hidden="true"><img src="proyectos/img/fieldsignal/demo-poster.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></a>
 ```
 
-[Servir]{.tag}
+[Detectar]{.tag}
 
 ### [FieldSignal](proyectos/fieldsignal.qmd)
 

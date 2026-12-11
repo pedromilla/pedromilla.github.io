@@ -24,7 +24,7 @@ pipelines from SAP and dashboards for the workshop network.
 ## What this portfolio does
 
 I use data science so that vehicles and machines stop less. The four projects follow the asset
-life cycle: operate, maintain, supply and serve. Each one starts from a concrete cost (a missing
+life cycle: operate, maintain, supply and detect. Each one starts from a concrete cost (a missing
 spare part, a failure nobody anticipated, a defect detected late, fuel burned for nothing),
 compares a model against an honest baseline and ends in a recommended decision with a public
 demo. The details are in [projects](projects/index.qmd) and in the [CV](cv/index.qmd).

@@ -34,7 +34,7 @@ espera unos segundos, o usa el respaldo.
 :::
 
 ::: {.project-card}
-[Servir]{.tag}
+[Detectar]{.tag}
 
 ## FieldSignal
 

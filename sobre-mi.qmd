@@ -24,7 +24,7 @@ pipelines ETL desde SAP y dashboards de la red de talleres.
 ## Qué hago en este portafolio
 
 Uso ciencia de datos para que vehículos y máquinas paren menos. Los cuatro proyectos siguen el
-ciclo del activo: operar, mantener, abastecer y servir. Cada uno parte de un costo concreto (un
+ciclo del activo: operar, mantener, abastecer y detectar. Cada uno parte de un costo concreto (un
 repuesto que falta, una falla que no se anticipó, un defecto que se detecta tarde, combustible de
 más), compara un modelo contra una línea base honesta y termina en una decisión recomendada con
 demo pública. Los detalles están en [proyectos](proyectos/index.qmd) y en el [CV](cv/index.qmd).

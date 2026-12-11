@@ -21,7 +21,7 @@ de postventa.
 :::
 
 ::: {.project-card}
-[Servir]{.tag}
+[Detectar]{.tag}
 
 ## [FieldSignal](fieldsignal.qmd)
 

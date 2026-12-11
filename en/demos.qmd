@@ -32,7 +32,7 @@ How much stock to hold for each spare part to meet the fill rate at the lowest c
 :::
 
 ::: {.project-card}
-[Serve]{.tag}
+[Detect]{.tag}
 
 ## FieldSignal
 
