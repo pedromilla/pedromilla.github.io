@@ -38,7 +38,7 @@ Riesgo de falla de componente en camiones. **Usuario:** jefe de mantenimiento de
 
 ### [EnergyLens](energylens.qmd)
 
-Eficiencia energética de flota mixta. **Usuario:** gerente de flota.
+Consumo por viaje sin el efecto de ruta, clima y vehículo, e idoneidad para electrificar (autos particulares de Ann Arbor). **Usuario:** gerente de flota.
 :::
 
 :::

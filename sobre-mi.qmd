@@ -5,8 +5,8 @@ description: "Quién soy y por qué combino ingeniería mecánica con ciencia de
 
 [FOTO_O_AVATAR]
 
-Soy [NOMBRE_APELLIDO], Analista Data Scientist con formación de Ingeniero Mecánico Automotriz
-([UNIVERSIDAD_PREGRADO]) y máster en Data Science ([UNIVERSIDAD_MASTER]).
+Soy Pedro Milla, Analista Data Scientist con formación de Ingeniero Mecánico Automotriz
+([UNIVERSIDAD_PREGRADO]) y máster en Data Science (Universidad del Desarrollo).
 
 ## Qué hago
 

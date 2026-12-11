@@ -1,14 +1,14 @@
 ---
 title: "Contacto"
-description: "Cómo contactar a [NOMBRE_APELLIDO]."
+description: "Cómo contactar a Pedro Milla."
 ---
 
 Sin formularios: escríbeme directamente.
 
 ::: {.link-list}
-- Email: <[EMAIL_CONTACTO]>
-- LinkedIn: [[LINKEDIN_URL]]([LINKEDIN_URL])
-- GitHub: <https://github.com/[GITHUB_USER]>
+- Email: <pedmilla@gmail.com>
+- LinkedIn: [https://www.linkedin.com/in/pedromilla/](https://www.linkedin.com/in/pedromilla/)
+- GitHub: <https://github.com/pedromilla>
 :::
 
-Ubicación: [CIUDAD_PAIS].
+Ubicación: Santiago, Chile.

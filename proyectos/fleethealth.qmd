@@ -6,7 +6,7 @@ description: "Supervivencia y decisión de inspección por costo esperado con da
 
 [Mantener]{.tag}
 
-**Resultado clave:** [RESULTADO_CLAVE_P02]
+**Resultado clave:** Costo de mantenimiento 34,3 % menor que no revisar en 5.045 camiones nunca vistos (36.867 frente a 56.100), al nivel del mejor resultado publicado
 
 ::: {.callout-important}
 ## Aviso
@@ -76,7 +76,7 @@ flowchart LR
 
 ## La app en cuatro gráficos
 
-La app ([demo en vivo]([DEMO_URL_P02])) ordena los camiones, deja cambiar los costos y la
+La app ([demo en vivo](https://fleethealth.streamlit.app/)) ordena los camiones, deja cambiar los costos y la
 capacidad del taller, y explica el riesgo de cada camión. Las imágenes salen de `make figures`
 en el repo, con el mismo código de la app.
 
@@ -136,6 +136,6 @@ encuentra un componente sano, como pretende la tabla de costos.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: [DEMO_URL_P02]
-- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/truck-component-failure-risk/>
-- Código, reportes y model card: <https://github.com/[GITHUB_USER]/truck-component-failure-risk>
+- Demo en vivo: https://fleethealth.streamlit.app/
+- Respaldo estático (reporte Quarto): <https://pedromilla.github.io/truck-component-failure-risk/>
+- Código, reportes y model card: <https://github.com/pedromilla/truck-component-failure-risk>

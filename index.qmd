@@ -1,11 +1,11 @@
 ---
-title: "[NOMBRE_APELLIDO]"
+title: "Pedro Milla"
 subtitle: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
 description: "Portafolio de ciencia de datos aplicada a automotriz, maquinaria y repuestos."
 ---
 
 Analista Data Scientist con formación de Ingeniero Mecánico Automotriz y máster en Data Science
-([UNIVERSIDAD_MASTER]). Busco [TIPO_DE_ROL] en [CIUDAD_PAIS].
+(Universidad del Desarrollo). Busco [TIPO_DE_ROL] en Santiago, Chile.
 
 ## Cuatro proyectos, un ciclo de vida del activo
 
@@ -22,7 +22,7 @@ termina en una decisión recomendada con demo pública.
 
 Demanda intermitente e inventario de repuestos.
 
-**Resultado:** [RESULTADO_CLAVE_P03]
+**Resultado:** Fill rate 88,8 % frente a 80,1 % del stock de seguridad normal, con un costo total 7,3 % menor, en demanda real fuera de muestra (2001-01 a 2002-03).
 :::
 
 ::: {.project-card}
@@ -32,7 +32,7 @@ Demanda intermitente e inventario de repuestos.
 
 Señal temprana de defectos en campo a partir de quejas públicas.
 
-**Resultado:** [RESULTADO_CLAVE_P01]
+**Resultado:** Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026)
 :::
 
 ::: {.project-card}
@@ -42,7 +42,7 @@ Señal temprana de defectos en campo a partir de quejas públicas.
 
 Riesgo de falla de componente en camiones.
 
-**Resultado:** [RESULTADO_CLAVE_P02]
+**Resultado:** Costo de mantenimiento 34,3 % menor que no revisar en 5.045 camiones nunca vistos (36.867 frente a 56.100), al nivel del mejor resultado publicado
 :::
 
 ::: {.project-card}
@@ -50,9 +50,9 @@ Riesgo de falla de componente en camiones.
 
 ### [EnergyLens](proyectos/energylens.qmd)
 
-Eficiencia energética de una flota mixta.
+Consumo por viaje sin el efecto de ruta, clima y vehículo, e idoneidad para electrificar.
 
-**Resultado:** [RESULTADO_CLAVE_P08]
+**Resultado:** Consumo esperado por viaje con un error de 0,88 L/100 km en viajes posteriores, 38 % menos que el promedio de cada auto (1,42), separando manejo de ruta, clima y vehículo
 :::
 
 :::

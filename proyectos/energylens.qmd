@@ -6,7 +6,7 @@ description: "Consumo esperado por viaje descontando ruta, clima y vehículo, e 
 
 [Operar]{.tag}
 
-**Resultado clave:** [RESULTADO_CLAVE_P08]
+**Resultado clave:** Consumo esperado por viaje con un error de 0,88 L/100 km en viajes posteriores, 38 % menos que el promedio de cada auto (1,42), separando manejo de ruta, clima y vehículo
 
 ::: {.callout-important}
 ## Aviso
@@ -55,7 +55,7 @@ flowchart LR
 
 ## La app en cuatro gráficos
 
-La app ([demo en vivo]([DEMO_URL_P08])) muestra el consumo por zona, explica cada viaje, ordena
+La app ([demo en vivo](https://energylens.streamlit.app/)) muestra el consumo por zona, explica cada viaje, ordena
 los autos cuyo manejo suma consumo y recalcula la electrificación con otros supuestos. Las
 imágenes salen de `make figures` en el repo, con el mismo código de la app.
 
@@ -116,6 +116,6 @@ flota comercial sin sus propias distancias diarias.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: [DEMO_URL_P08]
-- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/fleet-energy-efficiency/>
-- Código, reportes y model card: <https://github.com/[GITHUB_USER]/fleet-energy-efficiency>
+- Demo en vivo: https://energylens.streamlit.app/
+- Respaldo estático (reporte Quarto): <https://pedromilla.github.io/fleet-energy-efficiency/>
+- Código, reportes y model card: <https://github.com/pedromilla/fleet-energy-efficiency>

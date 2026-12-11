@@ -6,7 +6,7 @@ description: "Clasificación, pronóstico y política de inventario para repuest
 
 [Abastecer]{.tag}
 
-**Resultado clave:** [RESULTADO_CLAVE_P03]
+**Resultado clave:** Fill rate 88,8 % frente a 80,1 % del stock de seguridad normal, con un costo total 7,3 % menor, en demanda real fuera de muestra (2001-01 a 2002-03).
 
 ## En breve
 
@@ -70,7 +70,7 @@ flowchart LR
 
 ## La app en cuatro gráficos
 
-La app ([demo en vivo]([DEMO_URL_P03])) recorre el mismo flujo con la muestra de Car Parts o con
+La app ([demo en vivo](https://partsplanner.streamlit.app/)) recorre el mismo flujo con la muestra de Car Parts o con
 un CSV propio. Las imágenes salen de `make figures` en el repo, con el mismo código de la app.
 
 ![**Clasificación.** Cada punto es una pieza según el intervalo medio entre demandas (ADI) y la
@@ -137,6 +137,6 @@ persona. El CSV que se sube a la app se procesa en memoria y no se guarda.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: [DEMO_URL_P03]
-- Respaldo estático (Python en el navegador): <https://[GITHUB_USER].github.io/spare-parts-demand-inventory/>
-- Código, reportes y model card: <https://github.com/[GITHUB_USER]/spare-parts-demand-inventory>
+- Demo en vivo: https://partsplanner.streamlit.app/
+- Respaldo estático (Python en el navegador): <https://pedromilla.github.io/spare-parts-demand-inventory/>
+- Código, reportes y model card: <https://github.com/pedromilla/spare-parts-demand-inventory>

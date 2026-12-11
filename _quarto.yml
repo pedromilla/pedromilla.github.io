@@ -7,11 +7,11 @@ project:
 lang: es
 
 website:
-  title: "[NOMBRE_APELLIDO]"
+  title: "Pedro Milla"
   description: "Ingeniería mecánica + ciencia de datos para que vehículos y máquinas paren menos."
-  site-url: "https://[GITHUB_USER].github.io"
+  site-url: "https://pedromilla.github.io"
   navbar:
-    title: "[NOMBRE_APELLIDO]"
+    title: "Pedro Milla"
     left:
       - href: proyectos/index.qmd
         text: Proyectos
@@ -26,7 +26,7 @@ website:
       - href: contacto.qmd
         text: Contacto
   page-footer:
-    left: "© 2026 [NOMBRE_APELLIDO] · Código bajo licencia MIT"
+    left: "© 2026 Pedro Milla · Código bajo licencia MIT"
     right: "Hecho con [Quarto](https://quarto.org)"
 
 format:

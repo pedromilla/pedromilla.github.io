@@ -8,20 +8,20 @@ Si ves la pantalla de activación, espera unos segundos o usa el respaldo estát
 
 ## PartsPlanner {.link-list}
 
-- En vivo: [DEMO_URL_P03]
-- Respaldo estático: <https://[GITHUB_USER].github.io/spare-parts-demand-inventory/>
+- En vivo: https://partsplanner.streamlit.app/
+- Respaldo estático: <https://pedromilla.github.io/spare-parts-demand-inventory/>
 
 ## FieldSignal {.link-list}
 
-- En vivo: [DEMO_URL_P01]
-- Respaldo estático: <https://[GITHUB_USER].github.io/field-defect-early-warning/>
+- En vivo: https://fieldsignal.streamlit.app/
+- Respaldo estático: <https://pedromilla.github.io/field-defect-early-warning/>
 
 ## FleetHealth {.link-list}
 
-- En vivo: [DEMO_URL_P02]
-- Respaldo estático: <https://[GITHUB_USER].github.io/truck-component-failure-risk/>
+- En vivo: https://fleethealth.streamlit.app/
+- Respaldo estático: <https://pedromilla.github.io/truck-component-failure-risk/>
 
 ## EnergyLens {.link-list}
 
-- En vivo: [DEMO_URL_P08]
-- Respaldo estático: <https://[GITHUB_USER].github.io/fleet-energy-efficiency/>
+- En vivo: https://energylens.streamlit.app/
+- Respaldo estático: <https://pedromilla.github.io/fleet-energy-efficiency/>

@@ -6,7 +6,7 @@ description: "Alertas tempranas y priorización de combinaciones marca-modelo-a�
 
 [Servir]{.tag}
 
-**Resultado clave:** [RESULTADO_CLAVE_P01]
+**Resultado clave:** Revisando 25 combinaciones al mes, 12,8 % tuvieron recall en 6 meses frente a 7,8 % del baseline de volumen (recalls 2022–2026)
 
 ::: {.callout-important}
 ## Aviso
@@ -81,7 +81,7 @@ flowchart LR
 
 ## La app en cuatro gráficos
 
-La app ([demo en vivo]([DEMO_URL_P01])) ordena las combinaciones del mes, permite buscar
+La app ([demo en vivo](https://fieldsignal.streamlit.app/)) ordena las combinaciones del mes, permite buscar
 cualquier vehículo y explorar los modos de falla. Las imágenes salen de `make figures` en el
 repo, con el mismo código de la app, sin nombres de marcas.
 
@@ -154,7 +154,7 @@ seguridad, pero no hay una descarga abierta de reclamos: el primer usuario serí
 una flota con sus garantías y órdenes de taller. Chile aporta los vehículos en circulación (INE,
 ANAC), algo que NHTSA no tiene, y las alertas de EE. UU. del mismo modelo global sirven como
 señal temprana. Propuesta con fuentes y hoja de ruta en
-[docs/chile_latam.md](https://github.com/[GITHUB_USER]/field-defect-early-warning/blob/main/docs/chile_latam.md).
+[docs/chile_latam.md](https://github.com/pedromilla/field-defect-early-warning/blob/main/docs/chile_latam.md).
 
 ## Límites
 
@@ -165,6 +165,6 @@ un defecto establecido.
 
 ## Demo y código {.link-list}
 
-- Demo en vivo: [DEMO_URL_P01]
-- Respaldo estático (reporte Quarto): <https://[GITHUB_USER].github.io/field-defect-early-warning/>
-- Código, reportes y model card: <https://github.com/[GITHUB_USER]/field-defect-early-warning>
+- Demo en vivo: https://fieldsignal.streamlit.app/
+- Respaldo estático (reporte Quarto): <https://pedromilla.github.io/field-defect-early-warning/>
+- Código, reportes y model card: <https://github.com/pedromilla/field-defect-early-warning>
