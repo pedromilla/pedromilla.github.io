@@ -211,6 +211,20 @@ main h6 {
   color: var(--accent);
 }
 
+// Demo animations on the demos page: a still poster that a button swaps for the GIF.
+.demo-anim {
+  margin: 0.75rem 0 1rem;
+  img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--surface-alt);
+    border-radius: 6px;
+  }
+  figcaption {
+    margin-top: 0.5rem;
+  }
+}
+
 // Wide content scrolls inside its own region instead of the page.
 .table-scroll {
   overflow-x: auto;

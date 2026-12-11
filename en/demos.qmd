@@ -1,6 +1,7 @@
 ---
 title: "Demos"
 description: "Live demos and static backups of the four projects: the question each one answers and where to try it."
+include-after-body: ../_demo-anim.html
 ---
 
 Each project has a live app (Streamlit Community Cloud) and a static backup on GitHub Pages with
@@ -17,6 +18,13 @@ seconds, or use the backup. The apps are in Spanish.
 
 How much stock to hold for each spare part to meet the fill rate at the lowest cost?
 
+```{=html}
+<figure class="demo-anim">
+<img src="../proyectos/img/partsplanner/demo-poster.webp" data-gif="../proyectos/img/partsplanner/demo.gif" alt="Animated demo: the app plots 2,674 car parts on the ADI–CV² demand-class chart, shows a forecast fan chart with the reorder point, moves the fill-rate slider along the cost frontier and plays a simulated stock path." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (19 s)" data-stop="Stop the animation">Play the animated demo (19 s)</button></figcaption>
+</figure>
+```
+
 - [Live app](https://partsplanner.streamlit.app/)
 - [Static backup](https://pedromilla.github.io/spare-parts-demand-inventory/)
 - [Code](https://github.com/pedromilla/spare-parts-demand-inventory) ·
@@ -29,6 +37,13 @@ How much stock to hold for each spare part to meet the fill rate at the lowest c
 ## FieldSignal
 
 Which make, model, year and component combinations to review this month, before a recall?
+
+```{=html}
+<figure class="demo-anim">
+<img src="../proyectos/img/fieldsignal/demo-poster.webp" data-gif="../proyectos/img/fieldsignal/demo.gif" alt="Animated demo: the app ranks this month's make-model-year-system combinations, shows a cell's monthly complaints against its expected band with alerts and the recall, the failure-mode map and the lead time of detected recalls." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (18 s)" data-stop="Stop the animation">Play the animated demo (18 s)</button></figcaption>
+</figure>
+```
 
 - [Live app](https://fieldsignal.streamlit.app/)
 - [Static backup](https://pedromilla.github.io/field-defect-early-warning/)
@@ -43,6 +58,13 @@ Which make, model, year and component combinations to review this month, before 
 
 Which trucks to inspect before a component fails, given the cost of each mistake?
 
+```{=html}
+<figure class="demo-anim">
+<img src="../proyectos/img/fleethealth/demo-poster.webp" data-gif="../proyectos/img/fleethealth/demo.gif" alt="Animated demo: the app ranks trucks by the expected saving of an inspection, recomputes the fleet cost with other prices and workshop capacity, explains one truck's risk and shows the component's survival curve." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (20 s)" data-stop="Stop the animation">Play the animated demo (20 s)</button></figcaption>
+</figure>
+```
+
 - [Live app](https://fleethealth.streamlit.app/)
 - [Static backup](https://pedromilla.github.io/truck-component-failure-risk/)
 - [Code](https://github.com/pedromilla/truck-component-failure-risk) ·
@@ -55,6 +77,13 @@ Which trucks to inspect before a component fails, given the cost of each mistake
 ## EnergyLens
 
 Whom to coach on efficient driving, and which cars would be worth electrifying?
+
+```{=html}
+<figure class="demo-anim">
+<img src="../proyectos/img/energylens/demo-poster.webp" data-gif="../proyectos/img/energylens/demo.gif" alt="Animated demo: the app maps fuel use by area, explains one trip's expected consumption step by step, ranks the cars whose driving adds fuel, and recomputes which cars an EV could replace as range and prices change." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Play the animated demo (22 s)" data-stop="Stop the animation">Play the animated demo (22 s)</button></figcaption>
+</figure>
+```
 
 - [Live app](https://energylens.streamlit.app/)
 - [Static backup](https://pedromilla.github.io/fleet-energy-efficiency/)

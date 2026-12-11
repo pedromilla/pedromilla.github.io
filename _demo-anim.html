@@ -1,0 +1,13 @@
+<script>
+// Demo animations start only on request and can be stopped (WCAG 2.2.2): the button swaps the
+// still poster for the GIF and back.
+document.querySelectorAll(".demo-toggle").forEach((button) => {
+  const img = button.closest("figure").querySelector("img");
+  const poster = img.getAttribute("src");
+  button.addEventListener("click", () => {
+    const playing = img.getAttribute("src") !== poster;
+    img.setAttribute("src", playing ? poster : img.dataset.gif);
+    button.textContent = playing ? button.dataset.play : button.dataset.stop;
+  });
+});
+</script>

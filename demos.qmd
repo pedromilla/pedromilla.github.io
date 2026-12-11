@@ -1,6 +1,9 @@
 ---
 title: "Demos"
 description: "Demos en vivo y respaldos estáticos de los cuatro proyectos: qué pregunta responde cada uno y dónde probarlo."
+include-after-body: _demo-anim.html
+resources:
+  - proyectos/img/*/demo.gif
 ---
 
 Cada proyecto tiene una app en vivo (Streamlit Community Cloud) y un respaldo estático en GitHub
@@ -17,6 +20,13 @@ espera unos segundos, o usa el respaldo.
 
 ¿Cuánto stock tener de cada repuesto para cumplir el fill rate al menor costo?
 
+```{=html}
+<figure class="demo-anim">
+<img src="proyectos/img/partsplanner/demo-poster.webp" data-gif="proyectos/img/partsplanner/demo.gif" alt="Demo animada: la app ubica 2.674 repuestos en el gráfico de clases de demanda ADI–CV², muestra un fan chart del pronóstico con el punto de reorden, mueve el deslizador de fill rate sobre la frontera de costo y reproduce una trayectoria simulada de stock." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Ver la demo animada (19 s)" data-stop="Detener la animación">Ver la demo animada (19 s)</button></figcaption>
+</figure>
+```
+
 - [App en vivo](https://partsplanner.streamlit.app/)
 - [Respaldo estático](https://pedromilla.github.io/spare-parts-demand-inventory/)
 - [Código](https://github.com/pedromilla/spare-parts-demand-inventory) ·
@@ -29,6 +39,13 @@ espera unos segundos, o usa el respaldo.
 ## FieldSignal
 
 ¿Qué combinaciones de marca, modelo, año y componente revisar este mes antes de un recall?
+
+```{=html}
+<figure class="demo-anim">
+<img src="proyectos/img/fieldsignal/demo-poster.webp" data-gif="proyectos/img/fieldsignal/demo.gif" alt="Demo animada: la app ordena las combinaciones marca-modelo-año-sistema del mes, muestra las quejas mensuales de una celda contra su banda esperada con alertas y recall, el mapa de modos de falla y la anticipación de los recalls detectados." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Ver la demo animada (18 s)" data-stop="Detener la animación">Ver la demo animada (18 s)</button></figcaption>
+</figure>
+```
 
 - [App en vivo](https://fieldsignal.streamlit.app/)
 - [Respaldo estático](https://pedromilla.github.io/field-defect-early-warning/)
@@ -43,6 +60,13 @@ espera unos segundos, o usa el respaldo.
 
 ¿Qué camiones revisar antes de que falle un componente, según el costo de cada error?
 
+```{=html}
+<figure class="demo-anim">
+<img src="proyectos/img/fleethealth/demo-poster.webp" data-gif="proyectos/img/fleethealth/demo.gif" alt="Demo animada: la app ordena los camiones por el ahorro esperado de revisarlos, recalcula el costo de la flota con otros precios y capacidad del taller, explica el riesgo de un camión y muestra la curva de supervivencia del componente." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Ver la demo animada (20 s)" data-stop="Detener la animación">Ver la demo animada (20 s)</button></figcaption>
+</figure>
+```
+
 - [App en vivo](https://fleethealth.streamlit.app/)
 - [Respaldo estático](https://pedromilla.github.io/truck-component-failure-risk/)
 - [Código](https://github.com/pedromilla/truck-component-failure-risk) ·
@@ -55,6 +79,13 @@ espera unos segundos, o usa el respaldo.
 ## EnergyLens
 
 ¿A quién capacitar en manejo eficiente y qué autos convendría electrificar?
+
+```{=html}
+<figure class="demo-anim">
+<img src="proyectos/img/energylens/demo-poster.webp" data-gif="proyectos/img/energylens/demo.gif" alt="Demo animada: la app muestra un mapa del consumo por zona, explica paso a paso el consumo esperado de un viaje, ordena los autos cuyo manejo suma consumo y recalcula qué autos podría reemplazar un eléctrico al cambiar la autonomía y los precios." width="960" height="600" loading="lazy" decoding="async">
+<figcaption><button type="button" class="btn btn-sm btn-outline-secondary demo-toggle" data-play="Ver la demo animada (22 s)" data-stop="Detener la animación">Ver la demo animada (22 s)</button></figcaption>
+</figure>
+```
 
 - [App en vivo](https://energylens.streamlit.app/)
 - [Respaldo estático](https://pedromilla.github.io/fleet-energy-efficiency/)
